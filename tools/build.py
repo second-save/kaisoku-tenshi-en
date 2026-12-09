@@ -91,6 +91,22 @@ def marker(i, kind, jp):
     return encode_en(i, kind)
 
 
+def newline_continued(ops):
+    """Text that continues a window whose previous text ended mid-line would be glued on ("bit.Because") and wrapped
+    from the wrong column: start it on a new line instead. Window resets as in rows.py."""
+    import rows
+    col = 0
+    for op in ops:
+        if op.code == 0x0E or op.code == 0x14 or (op.code == 0x13 and op.args[0]):
+            col = 0
+        elif op.code == 0x15:
+            col = 0
+        elif op.code == 0x02 and op.text:
+            if 0 < col < rows.CELLS and op.text[0] < 0x80:   # English only; a full line wraps by itself
+                op.text = b'\r\n' + op.text
+            col = rows.text_rows(op.text, col)[1]
+
+
 def build_arcs(w, exe, rows, mark):
     for a in extract.ARCS:
         path = f'CHR/{a}_EV.ARC'
@@ -118,6 +134,7 @@ def build_arcs(w, exe, rows, mark):
                     ops[o].text = b
                     for op in ops[o + 1:o + n]:
                         op.text = b''
+            newline_continued(ops)
             out.append((name, scr.build(ops)))
         arc = scr.build_arc(out, hook.stage_blob(), hook.ARC_CAP)
         lba = w.write(path, arc, move=True)
