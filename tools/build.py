@@ -3,7 +3,7 @@
   python3 tools/build.py --marker   every dialogue line replaced by its id (width/box test)
 Files are rewritten in place: the EXE holds a file table (name, LBA, size), so nothing may move;
 a file may only grow into the free sectors before the next file."""
-import hashlib, os, shutil, struct, sys
+import csv, hashlib, os, shutil, struct, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import cdsector, scr, extract, hook
 from disc import Disc, RAW
@@ -26,7 +26,8 @@ def check_rom():
 class Writer:
     def __init__(self, path, disc):
         self.f, self.disc = open(path, 'r+b'), disc
-        starts = sorted(l for l, _, _, _ in disc.files.values())
+        # boundaries: every file start and every directory sector (a file may not grow into a directory)
+        starts = sorted({l for l, _, _, _ in disc.files.values()} | {d for _, _, d, _ in disc.files.values()})
         self.next_lba = {l: next((s for s in starts if s > l), l + 10 ** 6) for l in starts}
         exe_lba, exe_size, _, _ = disc.files['SLPS_015.53']
         self.free = exe_lba + (exe_size + 2047) // 2048     # 92 free sectors between the EXE and XA/A/OP01.STR
@@ -119,7 +120,7 @@ def build_arcs(w, exe, rows, mark):
                         op.text = b''
             out.append((name, scr.build(ops)))
         arc = scr.build_arc(out, hook.stage_blob(), hook.ARC_CAP)
-        lba = w.write(path, arc, move=a != 'YAT')
+        lba = w.write(path, arc, move=True)
         exe_table(exe, path, lba, len(arc))
         print(f'{path}: {len(arc)} bytes (limit {hook.ARC_CAP}) at LBA {lba}')
 
@@ -146,15 +147,29 @@ def main():
         hook.patch_exe(exe)
     import exetext, gfx
 
-    def put(path, data):   # graphics archives stay in place; the EXE table only lists some files
-        lba = w.write(path, data)
+    def put(path, data, move=False):   # in place (or into the gap); the EXE table only lists some files
+        lba = w.write(path, data, move)
         if path.replace('/', '\\').encode() + b'\0' in exe:
             exe_table(exe, path, lba, len(data))
         print(f'{path}: {len(data)} bytes')
     gfx.apply(put)
+    staff = {r['jp']: r['en'] for r in csv.DictReader(open(f'{R}/text/staff.tsv', encoding='utf-8'), delimiter='\t',
+                                                         quoting=csv.QUOTE_NONE) if r['en']}
+    ops = scr.parse(disc.read_file('VIS/ED/STAFF.SCR'))
+    for op in ops:   # credits: full-width English (KANJI.OL's ASCII hook isn't resident during the staff roll)
+        if op.code == 0x29 and op.text.decode('cp932') in staff:
+            op.text = exetext.fullwidth(staff[op.text.decode('cp932')])
+    put('VIS/ED/STAFF.SCR', scr.build(ops), move=True)   # loads into the old 34 KB script buffer
     exetext.patch(exe, mark)
     w.write('SLPS_015.53', bytes(exe))
     w.f.close()
+    # guard: directory sectors may differ from the original only in records' LBA/size fields
+    built = Disc(OUT)
+    for d in sorted({v[2] for v in disc.files.values()}):
+        a, b = disc.data(d), built.data(d)
+        fields = {o + k for _, _, dd, o in disc.files.values() if dd == d for k in range(2, 18)}
+        bad = [i for i in range(2048) if a[i] != b[i] and i not in fields]
+        assert not bad, f'directory sector {d} overwritten at {bad[:8]}'
     print('built', OUT, hashlib.sha1(open(OUT, 'rb').read()).hexdigest())
 
 
