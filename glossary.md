@@ -52,3 +52,5 @@ Translators append new proper nouns below with the id where they first appear.
 | 零美子 / 魔沙夫 | Remiko / Masao | readings guessed |
 | 大渇湖 / 日保市 | Lake Daikatsu / Hiboshi City | |
 | 店長 | Manager | Karin after the ending |
+| 極労山 / 火家山 | Mount Gokurou / Mount Kaka | readings guessed |
+| 設計図 | blueprints | |
