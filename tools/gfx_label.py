@@ -44,7 +44,7 @@ def main():
         m, sq = mask(r['en'], w, h, size, r.get('bold') == '1', r.get('align') == 'l')
         if sq:
             print('squeezed:', r['en'])
-        fill, shadow = int(r.get('fill') or FILL), int(r.get('shadow') or SHADOW)
+        fill, shadow = int(r.get('fill') or FILL), int(r.get('shadow') or SHADOW)   # shadow -1 = none
         px, mp = im.load(), m.load()
         grad = None
         if r.get('style') == 'grad':   # fill colour per row = the original lettering's commonest colour on that row
@@ -53,15 +53,16 @@ def main():
             for yy in range(h):
                 c = collections.Counter(px[x + xx, y + yy] for xx in range(w) if px[x + xx, y + yy])
                 grad.append(c.most_common(1)[0][0] if c else FILL)
+        keep = r.get('style') == 'keepbg'   # clear to the background of the gap row just above the rect
         for yy in range(h):
             for xx in range(w):
-                px[x + xx, y + yy] = 0
+                px[x + xx, y + yy] = px[x + xx, y - 1] if keep else 0
         for yy in range(h):
             for xx in range(w):
                 if mp[xx, yy]:
                     px[x + xx, y + yy] = grad[yy] if grad else fill
                     for dx, dy in ((1, 0), (0, 1), (1, 1)):
-                        if xx + dx < w and yy + dy < h and not mp[xx + dx, yy + dy]:
+                        if shadow >= 0 and xx + dx < w and yy + dy < h and not mp[xx + dx, yy + dy]:
                             px[x + xx + dx, y + yy + dy] = shadow
     for (path, e), im in imgs.items():
         out = os.path.join(gfx.SRC, path, f'{e:02d}.png')
