@@ -1,0 +1,18 @@
+rom/
+build/
+work/
+dist/
+release/
+.venv/
+__pycache__/
+tools/pcsx-redux/
+tools/armips
+*.state
+*.mcd
+.DS_Store
+/tools/jpsxdec/
+!tools/hooks/
+!tools/routes/
+/tools/redux
+.venv
+/Kaisoku Tenshi - The Rapid Angel (Japan)/
