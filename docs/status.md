@@ -1,15 +1,23 @@
 # Status
 
 ## Done (2026-12-09)
-- Recon, script parser (roundtrip-exact), KANJI.OL glyph hook (12-px scenes) + stage hook (16-px BIOS path, ASCII pairs).
-- Archives NATU/AYA/HARU/KARI relocated into the gap after the EXE (LBA 410-463), RAM buffer moved to 0x801EC800 (cap 0xC000).
-- "Forest bug" solved: a message of 3+ rows broke the game flow (intro jumped to a broken stage). Rule: every message
-  max 2 rows. Boxes: scene 42 letters/line, stage 32 letters/line, choice 1 line of 32 (`extract.py` box column).
-- EXE strings (text/exe.tsv) in full-width English; memory card text verified at boot.
-- Translation: 8 parallel batches (text/src/NN.tsv -> text/batch/NN.tsv, `tools/check_batch.py`).
+- Engine: script parser, KANJI.OL 12-px ASCII-pair hook (scenes), stage hook (16-px BIOS path). Script ARCs, YAT and
+  STAFF.SCR relocated into the gap after the EXE (LBA 410-482 of 501); RAM buffer at 0x801EC800 (cap 0xC000).
+- Rule: every message max 2 rows (3+ rows broke the game flow: "forest bug"). Boxes: scene 42, stage 32, choice 32.
+- Script: all 2480 units translated (8 batches), reviewed (no Critical), Important fixes + polish pass merged
+  (docs/polish.md all ticked).
+- EXE strings (text/exe.tsv, full-width; yes/no prompts as OK/No aligned to the cursor cells).
+- Credits (text/staff.tsv -> STAFF.SCR, full-width, Western order; KANJI.OL isn't resident in the staff roll).
+- Graphics: tools/gfx.py (RUNL codec, TA rebuild, indexed PNG round trip), tools/gfx_label.py + gfx/labels.tsv
+  (menu lettering): title menu, options, pause, TIME UP, character-select names, results labels. Verified in game.
+- Writer guard: files may not overwrite directory sectors (build asserts).
+- Release: tools/make_patch.py (xdelta, re-apply check, gates on check.py + polish.md), docs/release_readme.txt.
+
+## In progress
+- Art redraws by graphics agents (docs/graphics-brief.md): intro signs/captions, ending shop signs, stage signs
+  (survey: 28 high-importance textures; low ones like food-stall flags stay Japanese).
 
 ## Next
-- Merge batches (`check_batch.py --merge text/batch/*.tsv`), harmonize names (Dolce surname, Kongou Heavy Industries,
-  Hazuki company name, Tank Commander > 12 letters), reviewer pass.
-- Build, intro route QA (scene + stage boxes), graphics-text survey (title, area cards, pause menu).
-- Release patch (xdelta of Track 1) + README.
+- Re-import art, check TA sizes fit in place, cold-boot QA of intro scenes, then release zip (needs the user's OK
+  to publish under second-save).
+- Unverified in game: staff roll (full-width credits), area-clear results labels, TIME UP colours.
