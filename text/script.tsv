@@ -110,10 +110,10 @@ NATU:11:32	text	stage	やったー！外なのねぇぇ…！	Yay! Fresh air at 
 NATU:11:43	text	stage	ん？	Hm?
 NATU:11:59	text	scene	夏実！私よ。書類の中身がわかったわ。	Natsumi! It's me. I found out what's in the papers.
 NATU:11:67	text	scene	何ですか？	What is it?
-NATU:11:77	text	scene	はづき鉄道独自の、新型フレイ機関の設計図よ！	Blueprints for Hazuki Railway's own new Frey engine!
+NATU:11:77	text	scene	はづき鉄道独自の、新型フレイ機関の設計図よ！	Blueprints for Hazuki Railway's own new Frey Engine!
 NATU:11:81	text	scene	…じゃあ、今までの妨害は…。	…Then all the sabotage so far…
-NATU:11:85	text	scene	そう。現在、フレイ機関の市場を独占している…。	Yes. The company that monopolizes the Frey engine market…
-NATU:11:95	text	scene	こんごう重工！？	Kongou Industries!?
+NATU:11:85	text	scene	そう。現在、フレイ機関の市場を独占している…。	Yes. The company that monopolizes the Frey Engine market…
+NATU:11:95	text	scene	こんごう重工！？	Kongou Heavy Industries!?
 NATU:11:99	text	scene	そう考えるのが自然ね。	That's the natural conclusion.
 NATU:11:103	text	scene	…。	…
 NATU:11:107	text	scene	とにかく相手が悪いわ！	Anyway, they're too dangerous to cross!
@@ -127,7 +127,7 @@ NATU:11:137	text	scene	はいっ！！	Yes, ma'am!!
 NATU:12:0	name	scene	夏実	Natsumi
 NATU:12:1	name	scene	雇われ	Hired Sword
 NATU:12:12	text	stage	ふふっ　お遊びは終わりだ！	Heh heh. Playtime is over!
-NATU:12:17	text	stage	貴方達がこんごう重工の手先だって事はもうバレてるのよ！	We already know you work for Kongou Industries!
+NATU:12:17	text	stage	貴方達がこんごう重工の手先だって事はもうバレてるのよ！	We already know you work for Kongou Heavy Industries!
 NATU:12:20	text	stage	いい加減に諦めたら？	Why not just give up already?
 NATU:12:26	text	stage	一度受けた仕事を途中で投げ出す訳にはいかん！	I can't quit a job halfway once I've taken it!
 NATU:12:31	text	stage	こんごう重工とのこんごう（今後）の付き合いもあるしな…。	Besides, I want a Kong-going relationship with Kongou…
@@ -240,7 +240,7 @@ NATU:26:84	text	stage	止めなさい。邪魔すると怪我するわよ！	Sto
 NATU:27:0	name	scene	夏実	Natsumi
 NATU:27:1	name	scene	シスター	Sister
 NATU:27:8	text	stage	お止めなさい！何と罪深い事をするのです！	Stop this! What a sinful thing to do!
-NATU:27:14	text	stage	え？こんごう重工は教会まで抱き込んでるの！？	Huh? Kongou Industries even bought off the church!?
+NATU:27:14	text	stage	え？こんごう重工は教会まで抱き込んでるの！？	Huh? Kongou Heavy Industries even bought off the church!?
 NATU:27:18	text	stage	暴力では何事も解決しません…。	Violence solves nothing…
 NATU:27:22	text	stage	どんな事情か知りませんが押し込み強盗はいけません。	Whatever your reasons, breaking and entering is wrong.
 NATU:27:25	text	stage	さあ、悔い改めなさい。	Now, repent.
@@ -279,7 +279,7 @@ NATU:31:2	name	scene	山田博士	Dr. Yamada
 NATU:31:3	name	scene	平山博士	Dr. Hirayama
 NATU:31:4	name	scene	北博士	Dr. Kita
 NATU:31:5	name	scene	戦闘員	Grunt
-NATU:31:16	text	stage	この設計図は、うちのフレイ機関のレプリカですよ。	These blueprints are a replica of our own Frey engine.
+NATU:31:16	text	stage	この設計図は、うちのフレイ機関のレプリカですよ。	These blueprints are a replica of our own Frey Engine.
 NATU:31:21	text	stage	しかも作動原理の解釈に誤解があって	And they misread how it works, so…
 NATU:31:24	text	stage	このままでは動作不能です！	as is, it'll never run!
 NATU:31:29	text	stage	一杯食わされたな？社長！	You've been had, Boss!
@@ -313,7 +313,7 @@ NATU:33:21	text	stage	そうら！設計図だ！	There! Your blueprints!
 NATU:33:35	text	stage	サンキュ！クーリー！	Thanks, Cooley!
 NATU:33:42	text	stage	だっ　誰だきさま！	Wh-who the heck are you!?
 NATU:33:47	text	stage	こんごう社長！	President Kongou!
-NATU:33:50	text	stage	フレイ機関の市場を独占せんがため！	All to monopolize the Frey engine market!
+NATU:33:50	text	stage	フレイ機関の市場を独占せんがため！	All to monopolize the Frey Engine market!
 NATU:33:53	text	stage	ライバル会社の設計図を強奪したばかりか	Not only did you steal a rival's blueprints…
 NATU:33:56	text	stage	なんの罪もない配達員まで手にかけようなんて！	you even tried to kill an innocent courier!
 NATU:33:59	text	stage	労働基準監督所がゆるしても	The labor board may let that slide…
@@ -422,11 +422,11 @@ NATU:41:165	label	scene	絢音	Ayane
 NATU:41:166	text	scene	あら～ん　今日は随分遅かったわねぇ　ほほほ	My my, aren't we late today? Ohohoho!
 NATU:41:174	label	scene	春菜	Haruna
 NATU:41:175	text	scene	私より先に来てたよ…。	She got here before me…
-NATU:41:182:0	choice	choice	き、今日は雪ね。	I-it's gonna snow today.
+NATU:41:182:0	choice	choice	き、今日は雪ね。	W-wow, is hell freezing over?
 NATU:41:182:1	choice	choice	そうかこれは夢だわ。	I see, this is a dream.
 NATU:41:182:2	choice	choice	…すごい…。	…Amazing…
 NATU:41:195	label	scene	夏実	Natsumi
-NATU:41:196	text	scene	き、今日は雪ね。	I-it's gonna snow today.
+NATU:41:196	text	scene	き、今日は雪ね。	W-wow, is hell freezing over?
 NATU:41:199	label	scene	絢音	Ayane
 NATU:41:200	text	scene	ほーほほほーっ！	Ohohohohoh!
 NATU:41:203	label	scene	夏実	Natsumi
@@ -501,7 +501,7 @@ NATU:41:453	text	scene	わっ・判りました…。	O-okay…
 NATU:41:457	text	scene	じゃあ…コレ、よろしくお願いします。	Then… please take good care of this.
 NATU:42:9	label	scene	夏実	Natsumi
 NATU:42:10	text	scene	その後、軍警察の調査により『こんごう重工』や『はづき鉄道』の行ってきた妨害工作・武器密輸・違法研究・私設軍隊の所有、政府官僚との癒着。	Military police then exposed Kongou and Hazuki Railway: sabotage, arms smuggling,
-NATU:42:15	text	scene	その他、買収・乗っ取り・裏談合などの違法行為が次々と発覚。	illegal research, private armies, bribery, takeovers, bid-rigging and more.
+NATU:42:15	text	scene	その他、買収・乗っ取り・裏談合などの違法行為が次々と発覚。	illegal research, private armies, crooked officials, bid-rigging and more.
 NATU:42:19	label	scene	夏実	Natsumi
 NATU:42:20	text	scene	『こんごう重工』と『はづき鉄道』は解体され、その施設と子会社の大部分は国の管理下に置かれる事になった。	Both firms were dissolved, their plants and subsidiaries taken over by the state.
 NATU:42:24	text	scene	一方、有限会社はづき宅配便は…。	Meanwhile, Hazuki Express Ltd.…
@@ -630,9 +630,9 @@ AYA:6:26	text	stage	なにっ！？追剥ぎだとッ！？	What!? Highwayman, y
 AYA:6:29	text	stage	…と言うと、	…That reminds me,
 AYA:6:34	text	stage	親分てぇへんだ！てぇへんだ！	Boss, big trouble! Big trouble!
 AYA:6:39	text	stage	なんでぇ　また殺しかよ！	What, another murder!?
-AYA:6:44	text	stage	おい！はぎ！行くぜ！	Hey! Highway! Let's go!
+AYA:6:44	text	stage	おい！はぎ！行くぜ！	Hey, Way! Let's go, man!
 AYA:6:49	text	stage	へい！親分！	Aye, boss!
-AYA:6:54	text	stage	って、そりゃ『おい！はち！』でんがなーっっ！！	Wait, the line's "Hey! Hachi!", you dope!!
+AYA:6:54	text	stage	って、そりゃ『おい！はち！』でんがなーっっ！！	Wait, his sidekick's Hachi, not Way, man!!
 AYA:7:0	name	scene	絢音	Ayane
 AYA:7:22	text	stage	らっきー！ないす、たいみんぐー！	Lucky! Nice timing!
 AYA:7:33	text	stage	ふーっ　びっくりしたー！	Phew, that gave me a fright!
@@ -655,7 +655,7 @@ AYA:10:1	name	scene	山田博士	Dr. Yamada
 AYA:10:2	name	scene	平山博士	Dr. Hirayama
 AYA:10:3	name	scene	北博士	Dr. Kita
 AYA:10:13	text	stage	はははっ　見たまえ！この美しいボディを！	Hahaha, behold! Behold this beautiful body!
-AYA:10:16	text	stage	まるで伝説の魔神兵団のごとき力強さではないか！	Mighty as the legendary army of demon soldiers!
+AYA:10:16	text	stage	まるで伝説の魔神兵団のごとき力強さではないか！	Mighty as the legendary Demon Legion!
 AYA:10:22	text	stage	まっ半分以上はボクのおかげだけどね。	Well, more than half of that is thanks to me.
 AYA:10:29	text	stage	あら？制御部品の９７％は私の技術開発によるものよ？	Oh? 97% of the control parts are my tech, dear.
 AYA:10:45	text	stage	！？	?!
@@ -820,7 +820,7 @@ AYA:24:59	text	stage	さあ！とっとと、何処かに行ちゃいなさい�
 AYA:24:63	text	stage	あっ有難う！	Th-thank you!
 AYA:24:72	text	stage	バーカバーカ！騙されてやんのぉー！	Nyah nyah! You fell for it!
 AYA:24:75	text	stage	へっへっーだ！やっぱり間抜けだぜ！	Hehehe! What a dimwit!
-AYA:24:78	text	stage	覚えてろバーカッ！！	Remember me, stupid!!
+AYA:24:78	text	stage	覚えてろバーカッ！！	You'll pay for this, stupid!!
 AYA:24:87	text	stage	何だと！このヤローッ！！	Why, you little punk!!
 AYA:24:92	text	stage	…。	…
 AYA:24:97	text	stage	くっそー！逃げ足の早い奴っ！！	Dammit! He sure runs fast!!
@@ -926,9 +926,9 @@ AYA:33:90	text	stage	夏実！アンタ泥棒だったの！？	Natsumi! You're 
 AYA:33:95	text	stage	ち・違うわよ！	N-no I'm not!
 AYA:33:98	text	stage	ここに来る前に助けてもらったの。	She helped me on the way here.
 AYA:33:116	text	stage	ふーん…？	Hmm…?
-AYA:33:121	text	stage	と、そんな事よりボンバー返しなさい！	Anyway, give back my Bomber!
+AYA:33:121	text	stage	と、そんな事よりボンバー返しなさい！	Anyway, give back my bomb!
 AYA:33:126	text	stage	う・まだ覚えてたのね…。	Ugh, you still remember that…
-AYA:33:131	text	stage	そんな事より私のボンバー返しなさい！	Never mind that, give back my Bomber!
+AYA:33:131	text	stage	そんな事より私のボンバー返しなさい！	Never mind that, give back my bomb!
 AYA:33:136	text	stage	わあっ　今、そんな場合じゃないでしょ！	Whoa, this is NOT the time!
 AYA:33:141	text	stage	ま・とにかく！	W-well, anyway!
 AYA:33:145:0	choice	choice	ここは、私に任せて！	Leave this to me!
@@ -957,7 +957,7 @@ AYA:35:63	text	scene	そ・そんな事ないわよ！	N-no, I'm not!
 AYA:35:66	text	scene	気のせいよッ！	You're imagining it!
 AYA:35:70	text	scene	でも煙出てるわよ？	But you're smoking.
 AYA:35:74	text	scene	うるさいわねぇー！	Oh, shut up!
-AYA:35:92	text	scene	ボンバー返しなさい！	Give back my Bomber!
+AYA:35:92	text	scene	ボンバー返しなさい！	Give back my bomb!
 AYA:35:97	text	scene	もー、しつこいよ！	Geez, give it a rest!
 AYA:35:102	text	scene	大事な書類取られといてよくそんな事いえるわねェ？	You lost important papers and you dare say that?
 AYA:35:107	text	scene	うっ…！	Ugh…!
@@ -1326,7 +1326,7 @@ HARU:10:1	name	scene	山田博士	Dr. Yamada
 HARU:10:2	name	scene	平山博士	Dr. Hirayama
 HARU:10:3	name	scene	北博士	Dr. Kita
 HARU:10:13	text	stage	はははっ　見たまえ！この美しいボディを！	Hahaha! Behold! Behold this beautiful body!
-HARU:10:16	text	stage	まるで伝説の魔神兵団のごとき力強さではないか！	It's as mighty as the legendary demon legions!
+HARU:10:16	text	stage	まるで伝説の魔神兵団のごとき力強さではないか！	It's as mighty as the legendary Demon Legion!
 HARU:10:22	text	stage	まっ半分以上はボクのおかげだけどね。	Well, over half of it is thanks to me.
 HARU:10:29	text	stage	あら？制御部品の９７％は私の技術開発によるものよ？	Oh? I developed 97% of its control parts, you know?
 HARU:10:45	text	stage	！？	!?
@@ -1370,12 +1370,12 @@ HARU:12:1	name	scene	雇われ	Hired Sword
 HARU:12:11	text	stage	ふふっ　お遊びは終わりだ！	Heh! Playtime is over!
 HARU:12:16	text	stage	うあーっ　しっつこおーい！	Waaah, you're so persistent!
 HARU:12:21	text	stage	一度受けた仕事を途中で投げ出す訳にはいかん！	I can't drop a job halfway once I take it!
-HARU:12:26	text	stage	こんごう重工とのこんごう（今後）の付き合いもあるしな…。	I need to keep things Kongou-ing with Kongou Heavy Industries…
+HARU:12:26	text	stage	こんごう重工とのこんごう（今後）の付き合いもあるしな…。	Gotta keep a Kongou-term deal with Kongou Heavy Industries…
 HARU:12:31	text	stage	こんごう重工？	Kongou Heavy Industries?
 HARU:12:36	text	stage	問答無用！	Enough talk!
 HARU:13:0	name	scene	春菜	Haruna
 HARU:13:1	name	scene	雇われ	Hired Sword
-HARU:13:8	text	stage	またこんごう（今度）～。	Until Kongou-ing again~!
+HARU:13:8	text	stage	またこんごう（今度）～。	Kongou-dbye for now~!
 HARU:13:12	text	stage	なんなのあの人…？	What's with that guy…?
 HARU:14:0	name	scene	春菜	Haruna
 HARU:14:1	name	scene	エドナ	Edna
@@ -1388,7 +1388,7 @@ HARU:14:44	text	stage	ん？何だやる気か！？	Huh? Looking for a fight!?
 HARU:14:51	text	stage	ムッ！キミ、ちょっと失礼じゃない！？	Hmph! You're being really rude!
 HARU:14:57	text	stage	失礼だったらなんだい！？	And what if I am!?
 HARU:14:64	text	stage	あのぅ…。	Um…
-HARU:14:67	text	stage	荷物を置かずに見逃してもらう訳には…。	Could you let me go and keep the package…?
+HARU:14:67	text	stage	荷物を置かずに見逃してもらう訳には…。	Could I go without leaving the package…?
 HARU:14:73	text	stage	い・か・な・い！	N-O-P-E!
 HARU:15:0	name	scene	エドナ	Edna
 HARU:15:5	text	stage	これで勝ったとおもうなー！	Don't think this means you won!
@@ -1747,7 +1747,7 @@ HARU:41:418	text	scene	私も絢音に頼みたいのは山々なんだけどぉ
 HARU:41:421	text	scene	今一つ信頼性に欠けると言うかぁ…。	you're just not quite reliable, so…
 HARU:41:424	text	scene	ハッキリ言って任せらんない！	Frankly, I can't trust you with it!
 HARU:41:429	label	scene	絢音	Ayane
-HARU:41:430	text	scene	ががーん！！	Sha-boom!!
+HARU:41:430	text	scene	ががーん！！	*SHOCK*!!
 HARU:41:434	label	scene	春菜	Haruna
 HARU:41:435	text	scene	じゃ！夏実！	Okay! Natsumi!
 HARU:41:438	text	scene	いってきまーすっっ！！	I'm off!!
@@ -1769,7 +1769,7 @@ HARU:42:15	text	scene	その他、買収・乗っ取り・裏談合などの違�
 HARU:42:19	label	scene	夏実	Natsumi
 HARU:42:20	text	scene	『こんごう重工』と『はづき鉄道』は解体され、その施設と子会社の大部分は国の管理下に置かれる事になった。	Both firms were broken up, and most of their assets seized by the state.
 HARU:42:24	text	scene	一方、有限会社はづき宅配便は…。	As for Hazuki Express Ltd.…
-HARU:42:28	text	scene	『はづき鉄道』の財産整理に当たって、十分な利益の上がっていなかった『はづき宅配便』は、出資を打ち切られ事実上の倒産となった。	Never profitable, it lost its funding when Hazuki Railway was liquidated.
+HARU:42:28	text	scene	『はづき鉄道』の財産整理に当たって、十分な利益の上がっていなかった『はづき宅配便』は、出資を打ち切られ事実上の倒産となった。	Unprofitable, it lost its funding in the liquidation and went bust.
 HARU:42:33	text	scene	華鈴社長は会社設立にあたって、個人的に親会社に借金をしていたため、今も借金の返済に追われている。	Karin had borrowed from the parent firm to start it. She's still paying it off.
 HARU:42:44	label	scene	春菜	Haruna
 HARU:42:45	text	scene	そして…。	And so…
@@ -1889,15 +1889,15 @@ KARI:7:0	name	scene	ドルチェ	Dolce
 KARI:7:1	name	scene	夏実	Natsumi
 KARI:7:2	name	scene	クーリー	Cooley
 KARI:7:3	name	scene	雇われ	Hired Sword
-KARI:7:12	text	stage	うわあっ　しつっこ～い！	Ugh, you're so persistent!
-KARI:7:16	text	stage	なにっ！？　しつこいと言うと	What?! "Persistent," you say?
+KARI:7:12	text	stage	うわあっ　しつっこ～い！	Ugh, you're so pushy!
+KARI:7:16	text	stage	なにっ！？　しつこいと言うと	What?! "Pushy," you say?
 KARI:7:20	text	stage	ちょっと甘酸っぱい青春時代の思い出と言うか	Like a bittersweet memory of youth,
-KARI:7:24	text	stage	いやーん、初めて人を好きになっちゃったっ　てへっ。	"Teehee, my heart's first insistent crush!"
-KARI:7:28	text	stage	って、そりゃ初恋でんがなーっっ！！	Wait, that's "first love," you dope!!
+KARI:7:24	text	stage	いやーん、初めて人を好きになっちゃったっ　てへっ。	"Teehee, my very first puppy love!"
+KARI:7:28	text	stage	って、そりゃ初恋でんがなーっっ！！	Wait, that's PUPPY, not PUSHY!!
 KARI:7:41	text	stage	何者だッ！！	Who goes there?!
 KARI:7:58	text	stage	愛と正義の快速美少…！	The rapid pretty girl of love and justice…!
 KARI:7:63	text	stage	快速美女！	Rapid pretty WOMAN!
-KARI:7:67	text	stage	スピード快盗ムール＝ドルチェ！！	Speed Phantom Thief Mur Dolce!!
+KARI:7:67	text	stage	スピード快盗ムール＝ドルチェ！！	Speed Thief Dolce Moore!!
 KARI:7:72	text	stage	…。	…
 KARI:7:75	text	stage	今なんで言い直したの？	Why'd you correct yourself just now?
 KARI:7:81	text	stage	うるさいっ！	Shut up!
@@ -1924,7 +1924,7 @@ KARI:10:1	name	scene	山田博士	Dr. Yamada
 KARI:10:2	name	scene	平山博士	Dr. Hirayama
 KARI:10:3	name	scene	北博士	Dr. Kita
 KARI:10:13	text	stage	はははっ　見たまえ！この美しいボディを！	Hahaha! Behold! Behold this beautiful body!
-KARI:10:16	text	stage	まるで伝説の魔神兵団のごとき力強さではないか！	Mighty as the legendary demon legions, is it not?!
+KARI:10:16	text	stage	まるで伝説の魔神兵団のごとき力強さではないか！	Mighty as the legendary Demon Legion, is it not?!
 KARI:10:22	text	stage	まっ半分以上はボクのおかげだけどね。	Well, over half of that is thanks to ME.
 KARI:10:29	text	stage	あら？制御部品の９７％は私の技術開発によるものよ？	Oh? 97% of the control parts came from MY research.
 KARI:10:44	text	stage	！？	!?
@@ -2008,9 +2008,9 @@ KARI:19:1	name	scene	雇われ	Hired Sword
 KARI:19:16	text	stage	ふふっ　お遊びは終わりだ！	Heh! Playtime's over!
 KARI:19:21	text	stage	もういいわよ！	Oh, enough already!
 KARI:19:24	text	stage	また駄洒落をいいたくて出てきたの？	Did you come back just to make more bad puns?
-KARI:19:29	text	stage	黙れッ！今度は本気だ！	Silence! This time I'm going all out!
+KARI:19:29	text	stage	黙れッ！今度は本気だ！	Silence! No more monkey business!
 KARI:19:34	text	stage	ウキーッウキキッ！	Ook ook! Eek eek!
-KARI:19:39	text	stage	それはモンキーでんがなーッ！！	That's not all out, that's ape!!
+KARI:19:39	text	stage	それはモンキーでんがなーッ！！	NOW it's monkey business!!
 KARI:19:45	text	stage	クーリー。絶対見習っちゃだめよ！	Cooley. Don't you EVER copy him!
 KARI:20:0	name	scene	ドルチェ	Dolce
 KARI:20:1	name	scene	弟子	Apprentice
@@ -2198,8 +2198,8 @@ KARI:33:136	text	stage	フレイ機関の市場を独占せんがため！	To co
 KARI:33:139	text	stage	ライバル会社の設計図を強奪したばかりか	not only did you steal a rival's plans,
 KARI:33:142	text	stage	なんの罪もない配達員まで手にかけようなんて！	you'd even kill an innocent courier!
 KARI:33:145	text	stage	労働基準監督所がゆるしても	The labor board may let it slide,
-KARI:33:150	text	stage	スピード快盗！『ドルチェ＝ムール』が許しませんッ！	but Rapid Phantom Thief Dolce Moore won't!
-KARI:33:154	text	stage	スピード快盗！？	Rapid Phantom Thief?!
+KARI:33:150	text	stage	スピード快盗！『ドルチェ＝ムール』が許しませんッ！	but Speed Thief Dolce Moore won't!
+KARI:33:154	text	stage	スピード快盗！？	Speed Thief?!
 KARI:33:161	text	stage	行くわよ！	Here I come!
 KARI:34:0	name	scene	ドルチェ	Dolce
 KARI:34:7	text	stage	夏実が危ないわッ！	Natsumi's in danger!
@@ -2237,7 +2237,7 @@ KARI:37:30	text	stage	…！？これはッ…！！	…!? This is…!!
 KARI:37:35	text	stage	そうよ！それは…	That's right! It's…
 KARI:37:38	text	stage	貴方がこんごう社長を陥れる為に使った	what you used to frame President Kongou:
 KARI:37:41	text	stage	はづき鉄道式新型フレイ機関の設計図…。	the Hazuki Railway's new Frey Engine plans…
-KARI:37:45	text	stage	な～んて…本当は動きもしない、ただの落書きだけどネ～？	Or so they say. Really just useless doodles, huh~?
+KARI:37:45	text	stage	な～んて…本当は動きもしない、ただの落書きだけどネ～？	…Kidding! It's a doodle that doesn't even run~!
 KARI:37:50	text	stage	フンッ！何の話かサッパリわからんな！	Hmph! I have no idea what you're talking about!
 KARI:37:54	text	stage	何か言いたいことが有るなら！	If you've got something to say,
 KARI:37:58	text	stage	コソコソ隠れずに正々堂々と…	instead of skulking around,
@@ -2430,9 +2430,9 @@ KARI:41:604	text	scene	クーリー？	Cooley?
 KARI:41:613	label	scene	華鈴	Karin
 KARI:41:614	text	scene	そんなに待てるわけないでしょ！？	As if I could wait that long!?
 KARI:42:9	label	scene	華鈴	Karin
-KARI:42:10	text	scene	その後、軍警察の調査により『こんごう重工』や『はづき鉄道』の行ってきた妨害工作・武器密輸・違法研究・私設軍隊の所有、政府官僚との癒着。	Police exposed Kongou and Hazuki's sabotage, arms deals, private armies…
+KARI:42:10	text	scene	その後、軍警察の調査により『こんごう重工』や『はづき鉄道』の行ってきた妨害工作・武器密輸・違法研究・私設軍隊の所有、政府官僚との癒着。	The MPs uncovered Kongou and Hazuki's sabotage, gunrunning, illicit labs,
 KARI:42:15	label	scene	華鈴	Karin
-KARI:42:16	text	scene	その他、買収・乗っ取り・裏談合などの違法行為が次々と発覚。	Buyouts, takeovers, bid-rigging… one crime after another came to light.
+KARI:42:16	text	scene	その他、買収・乗っ取り・裏談合などの違法行為が次々と発覚。	private armies, ties to officials, buyouts, takeovers, bid-rigging… and more.
 KARI:42:20	label	scene	華鈴	Karin
 KARI:42:21	text	scene	『こんごう重工』と『はづき鉄道』は解体され、その施設と子会社の大部分は国の管理下に置かれる事になった。	Both firms were broken up; most of their assets went under state control.
 KARI:42:25	text	scene	一方、有限会社はづき宅配便は…。	Meanwhile, Hazuki Express Ltd.…
