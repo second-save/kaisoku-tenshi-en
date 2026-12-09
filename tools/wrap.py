@@ -2,8 +2,9 @@
 Words are wrapped here so the engine's per-cell auto-wrap (struct+0x2a) never splits a word.
 A literal \\n in the TSV forces a break. '…' becomes 0x7F (ellipsis glyph in font6)."""
 
-LINE_CELLS = 21      # cells per line in the scene box (marker build: 42 letters, engine wraps after 21 cells)
-LINES = 3            # lines per box
+CELLS = {'scene': 21, 'stage': 16, 'choice': 16}   # cells per line (marker builds: 42 / 32 letters)
+LINE_CELLS = 21
+LINES = 2            # rows per message: the original never exceeds 2, and longer ones broke the game flow
 MAP = {'…': '\x7f', '’': "'", '‘': "'", '“': '"', '”': '"', '—': '-', '–': '-', '　': ' '}
 
 
@@ -23,12 +24,13 @@ def lines(s, width=None):
     return out
 
 
-def encode(s, kind='text'):
+def encode(s, kind='text', box='scene'):
     s = ''.join(MAP.get(c, c) for c in s)
     bad = [c for c in s if not ' ' <= c <= '\x7f']
     if bad:
         raise ValueError(f'non-ASCII in English text: {bad!r} in {s!r}')
-    ls = lines(s)
+    cells = CELLS.get(box, LINE_CELLS)
+    ls = lines(s, 2 * cells)
     out = b''
     for i, l in enumerate(ls):
         b = l.encode('ascii')
@@ -36,17 +38,19 @@ def encode(s, kind='text'):
             b += b' '
         out += b
         # a full line wraps by itself (engine: col == max -> new line); an explicit 0D 0A there would add a blank line
-        if i < len(ls) - 1 and len(b) < 2 * LINE_CELLS:
+        if i < len(ls) - 1 and len(b) < 2 * cells:
             out += b'\r\n'
     return out
 
 
-def check(s):
+def check(s, box='scene'):
     """Problems for the lint: line too long, too many lines."""
-    ls = lines(''.join(MAP.get(c, c) for c in s))
-    errs = [f'line {i + 1} is {len(l)} > {2 * LINE_CELLS} letters' for i, l in enumerate(ls) if len(l) > 2 * LINE_CELLS]
-    if len(ls) > LINES:
-        errs.append(f'{len(ls)} lines > {LINES}')
+    w = 2 * CELLS.get(box, LINE_CELLS)
+    ls = lines(''.join(MAP.get(c, c) for c in s), w)
+    errs = [f'line {i + 1} is {len(l)} > {w} letters' for i, l in enumerate(ls) if len(l) > w]
+    n = 1 if box == 'choice' else LINES
+    if len(ls) > n:
+        errs.append(f'{len(ls)} lines > {n} ({box} box, {w} letters per line)')
     return errs
 
 
@@ -56,4 +60,6 @@ if __name__ == '__main__':
     assert encode('ab\\ncd') == b'ab\r\ncd'
     assert encode('a' * 41 + ' b') == b'a' * 41 + b' b '
     assert encode('a' * 40 + ' bb') == b'a' * 40 + b'\r\nbb'
+    assert encode('a' * 30 + ' bb', box='stage') == b'a' * 30 + b'\r\nbb'
+    assert check('a ' * 40, 'stage') and not check('a ' * 30, 'stage')
     print('ok')

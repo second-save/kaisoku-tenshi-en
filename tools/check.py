@@ -15,8 +15,8 @@ for r in rows.values():
     if not r['en']:
         continue
     try:
-        errs = wrap.check(r['en']) if r['kind'] in ('text', 'choice') else []
-        wrap.encode(r['en'], r['kind'])
+        errs = wrap.check(r['en'], r['box']) if r['kind'] in ('text', 'choice') else []
+        wrap.encode(r['en'], r['kind'], r['box'])
     except ValueError as e:
         errs = [str(e)]
     if r['kind'] in ('name', 'label') and len(r['en']) > 16:

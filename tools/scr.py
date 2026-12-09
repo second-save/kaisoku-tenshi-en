@@ -135,16 +135,18 @@ def read_arc(data):
     return out
 
 
-def build_arc(entries):
+def build_arc(entries, pre=b'', limit=ARC_LIMIT):
+    """pre: bytes placed between the entry table and the first script (the English glyph hook)."""
     head = b'TSar\x80\x02' + struct.pack('<H', len(entries)) + bytes(8)
-    off = len(head) + 32 * len(entries)
+    pre += bytes(-len(pre) % 4)
+    off = len(head) + 32 * len(entries) + len(pre)
     table, blob = b'', b''
     for name, d in entries:
         table += struct.pack('<II', off + len(blob), len(d)) + name
         blob += d + bytes(-len(d) % 4)
-    out = head + table + blob
-    if len(out) > ARC_LIMIT:
-        raise ValueError('ARC is %d bytes, game buffer holds %d' % (len(out), ARC_LIMIT))
+    out = head + table + pre + blob
+    if len(out) > limit:
+        raise ValueError('ARC is %d bytes, game buffer holds %d' % (len(out), limit))
     return out
 
 

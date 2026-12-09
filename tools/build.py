@@ -28,44 +28,54 @@ class Writer:
         self.f, self.disc = open(path, 'r+b'), disc
         starts = sorted(l for l, _, _, _ in disc.files.values())
         self.next_lba = {l: next((s for s in starts if s > l), l + 10 ** 6) for l in starts}
+        exe_lba, exe_size, _, _ = disc.files['SLPS_015.53']
+        self.free = exe_lba + (exe_size + 2047) // 2048     # 92 free sectors between the EXE and XA/A/OP01.STR
+        self.free_end = self.next_lba[exe_lba]
 
-    def write(self, name, data):
+    def write(self, name, data, move=False):
+        """Write a file in place, or (move=True) into the free gap after the EXE. Returns its LBA."""
         lba, size, dlba, doff = self.disc.files[name]
-        secs, room = (len(data) + 2047) // 2048, self.next_lba[lba] - lba
-        if secs > room:
-            raise SystemExit(f'{name}: {len(data)} bytes needs {secs} sectors, only {room} before the next file')
-        old_secs = (size + 2047) // 2048
+        secs = (len(data) + 2047) // 2048
+        if move:
+            lba, self.free = self.free, self.free + secs
+            if self.free > self.free_end:
+                raise SystemExit(f'{name}: no room left in the gap after the EXE')
+        elif secs > self.next_lba[lba] - lba:
+            raise SystemExit(f'{name}: {len(data)} bytes needs {secs} sectors, only {self.next_lba[lba] - lba} before the next file')
         for i in range(secs):
             self.f.seek((lba + i) * RAW)
             s = bytearray(self.f.read(RAW))
-            if i >= old_secs:  # gap sector: make it a data sector of this file
-                s[16:24] = bytes([0, 0, 8, 0] * 2)
-            s[18] = s[22] = 0x89 if i == secs - 1 else 0x08   # EOF/EOR flags on the last sector only
+            s[16:24] = bytes([0, 0, 8, 0] * 2)                 # Form 1 data sector
+            if i == secs - 1:
+                s[18] = s[22] = 0x89                            # EOF/EOR on the last sector only
             chunk = data[i * 2048:(i + 1) * 2048]
             s[24:24 + 2048] = chunk + bytes(2048 - len(chunk))
             self.f.seek((lba + i) * RAW)
             self.f.write(cdsector.finish(s, lba + i))
-        self.f.seek(dlba * RAW)  # ISO 9660 directory record size
+        self.f.seek(dlba * RAW)  # ISO 9660 directory record: LBA and size
         s = bytearray(self.f.read(RAW))
         o = 24 + doff
+        s[o + 2:o + 10] = struct.pack('<I', lba) + struct.pack('>I', lba)
         s[o + 10:o + 18] = struct.pack('<I', len(data)) + struct.pack('>I', len(data))
         self.f.seek(dlba * RAW)
         self.f.write(cdsector.finish(s, dlba))
+        return lba
 
 
-def exe_table_size(exe, name, size):
-    """The EXE's own file table: 20-byte name, u32 LBA, u32 size."""
+def exe_table(exe, name, lba, size):
+    """The EXE's own file table (the game opens files through it): 20-byte name, u32 LBA, u32 size."""
     key = name.replace('/', '\\').encode() + b'\0'
     i = exe.find(key)
     assert i > 0 and exe.find(key, i + 1) < 0, name
-    struct.pack_into('<I', exe, i + 24, size)
+    assert struct.unpack_from('<I', EXE_ORIG, i + 20)[0] == ORIG_LBA[name], f'{name}: EXE table LBA mismatch'
+    struct.pack_into('<II', exe, i + 20, lba, size)
 
 
-def encode_en(s, kind):
+def encode_en(s, kind, box='scene'):
     """English -> bytes: ASCII pairs fill a 2-byte cell; '\\n' -> 0D 0A cell; odd length padded with a space.
     Line breaking is done here (wrap.py) so the engine's auto-wrap never fires mid-word."""
     import wrap
-    b = wrap.encode(s, kind)
+    b = wrap.encode(s, kind, box)
     assert len(b) % 2 == 0 and 0 not in b
     return b
 
@@ -75,7 +85,7 @@ def marker(i, kind, jp):
         return jp.encode('cp932')
     # id, then a 70-letter ruler with no spaces: the engine's own wrap shows the real cells per line
     ruler = ''.join('%d' % (n // 10 % 10) if n % 10 == 0 else 'abcdefghi'[n % 10 - 1] for n in range(70))
-    if i.startswith(('NATU:0:', 'NATU:41:')):   # first scenes reached; the rest stay short (ARC cap)
+    if i.startswith(tuple(os.environ.get('RULER', 'NATU:0:').split(','))):   # first scenes reached; the rest stay short (ARC cap)
         return encode_en(i + '\\n' + ruler, kind)
     return encode_en(i, kind)
 
@@ -88,10 +98,19 @@ def build_arcs(w, exe, rows, mark):
         for e, (name, data) in enumerate(ents):
             ops = scr.parse(data)
             for o, n, kind, k in extract.units(ops):
-                r = rows[extract.uid(a, e, o, k)]
+                r = rows.get(extract.uid(a, e, o, k))
+                if r is None:
+                    continue
                 if not (mark or r['en']):
                     continue
-                b = marker(r['id'], kind, r['jp']) if mark else encode_en(r['en'], kind)
+                mr = os.environ.get('MARK_RANGE')   # debug bisect: "NATU:41:100-200"
+                if mark and mr:
+                    pre, rng = mr.rsplit(':', 1); lo, hi = map(int, rng.split('-'))
+                    if not (r['id'].startswith(pre + ':') and lo <= int(r['id'].split(':')[2]) < hi):
+                        continue
+                if mark and os.environ.get('MARK_ONLY') and not r['id'].startswith(tuple(os.environ['MARK_ONLY'].split(','))):
+                    continue
+                b = marker(r['id'], kind, r['jp']) if mark else encode_en(r['en'], kind, r['box'])
                 if k is not None:
                     ops[o].text[k] = b
                 else:
@@ -99,10 +118,10 @@ def build_arcs(w, exe, rows, mark):
                     for op in ops[o + 1:o + n]:
                         op.text = b''
             out.append((name, scr.build(ops)))
-        arc = scr.build_arc(out)
-        w.write(path, arc)
-        exe_table_size(exe, path, len(arc))
-        print(f'{path}: {len(arc)} bytes (limit {scr.ARC_LIMIT})')
+        arc = scr.build_arc(out, hook.stage_blob(), hook.ARC_CAP)
+        lba = w.write(path, arc, move=a != 'YAT')
+        exe_table(exe, path, lba, len(arc))
+        print(f'{path}: {len(arc)} bytes (limit {hook.ARC_CAP}) at LBA {lba}')
 
 
 def main():
@@ -118,10 +137,13 @@ def main():
     disc = Disc(SRC)
     w = Writer(OUT, disc)
     exe = bytearray(disc.read_file('SLPS_015.53'))
-    build_arcs(w, exe, extract.load(), mark)
-    kanji = hook.patch_kanji(disc.read_file('BIN/KANJI.OL'))
-    w.write('BIN/KANJI.OL', kanji)
-    exe_table_size(exe, 'BIN/KANJI.OL', len(kanji))
+    global EXE_ORIG, ORIG_LBA
+    EXE_ORIG, ORIG_LBA = bytes(exe), {n: v[0] for n, v in disc.files.items()}
+    build_arcs(w, exe, {} if '--no-text' in sys.argv else extract.load(), mark)
+    if True:
+        kanji = hook.patch_kanji(disc.read_file('BIN/KANJI.OL'))
+        exe_table(exe, 'BIN/KANJI.OL', w.write('BIN/KANJI.OL', kanji), len(kanji))
+        hook.patch_exe(exe)
     import exetext
     exetext.patch(exe, mark)
     w.write('SLPS_015.53', bytes(exe))
