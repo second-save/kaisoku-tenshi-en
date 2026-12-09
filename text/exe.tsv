@@ -1,0 +1,27 @@
+addr	jp	en
+800aabec	万能ツルハシを手に入れた！	Got Pickaxe!
+800aac08	これで壊れそうな壁を崩しちゃえ！	Now smash walls!
+800ad8c8	この壁は崩せそうだけど…。	Cracked wall…
+800ad8e4	何か道具はないかなあ…。	Need a tool…
+800b573c	快速天使　オールクリアー　ドルチェと雇われ剣士が使用可能	All Clear-Dolce/Hired Sword
+800b5dfc	メモリーカードを検査中	Card check…
+800b5e14	ロード中	Load…
+800b5e20	ロードは完了しました	Loaded.
+800b5e38	ロードは失敗しました	Load failed
+800b5e50	セーブ中	Save…
+800b5e5c	セーブは完了しました	Saved.
+800b5e74	セーブは失敗しました	Save failed
+800b5e8c	メモリーカードが挿入されていません	No memory card
+800b5eb0	メモリーカードが初期化されていません	Card not formatted
+800b5ed8	初期化しますか？　はい／いいえ	Format?  Yes/No
+800b5ef8	初期化中	Wait…
+800b5f04	初期化に失敗しました	Format fail
+800b5f1c	データが存在していません	No save data
+800b5f38	データが破壊されています	Data corrupt
+800b5f54	すでにデータが存在しています	Save exists.
+800b5f74	メモリーカードが差し替えられています	Card swapped
+800b5f9c	上書きしますか？　はい／いいえ	Replace? Yes/No
+800b5fbc	空きブロックが足りません	Card is full
+800b5fd8	もう一度セーブしますか？　はい／いいえ	Save again?  Yes/No
+800b6000	もう一度ロードしますか？　はい／いいえ	Load again?  Yes/No
+800b6028	ロードしませんでした	Not loaded

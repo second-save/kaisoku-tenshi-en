@@ -30,7 +30,11 @@ def patch(exe, mark=False):
             off = int(r['addr'], 16) - EXE_BASE
             jp = r['jp'].encode('cp932')
             assert exe[off:off + len(jp)] == jp, r['addr']
+            end = off + len(jp)
+            while exe[end] == 0:   # NUL padding up to the next string
+                end += 1
+            slot = end - off - 1   # keep one NUL terminator
             en = fullwidth(r['en'])
-            if len(en) > len(jp):
-                raise SystemExit(f"{r['addr']}: English {len(en)} bytes > Japanese {len(jp)}")
-            exe[off:off + len(jp)] = en + bytes(len(jp) - len(en))
+            if len(en) > slot:
+                raise SystemExit(f"{r['addr']}: English {len(en)} bytes > slot {slot}")
+            exe[off:off + slot] = en + bytes(slot - len(en))
