@@ -1,4 +1,4 @@
-path	entry	x	y	w	h	size	en	bold	align
+path	entry	x	y	w	h	size	en	bold	align	style	fill	shadow
 ETC/TITLE.TA	1	0	0	160	24	18	Options	1
 ETC/TITLE.TA	1	0	32	112	16	12	Back to Title	0
 ETC/TITLE.TA	1	128	32	96	16	12	to go back	0	l
@@ -43,3 +43,14 @@ ETC/NAME.TA	6	80	224	64	16	12	Rumble	0
 ETC/NAME.TA	6	0	224	80	16	12	Congrats!	0
 ETC/TITLE.TA	1	112	144	144	32	24	Best Score	1
 ETC/NAME.TA	6	112	144	144	32	24	Best Score	1
+ETC/ONLYONE.TA	1	0	0	128	16	12	Continue		
+ETC/ONLYONE.TA	1	0	16	112	16	12	Back to Title		
+ETC/ONLYONE.TA	1	112	32	144	16	12	Really quit?		
+ETC/ONLYONE.TA	1	208	48	48	16	12	No		
+ETC/ONLYONE.TA	1	224	64	32	16	12	Yes		
+ETC/ONLYONE.TA	0	0	64	64	20	14	TIME UP!	0		grad
+ETC/PLAYSEL1.TA	8	0	0	96	32	22	Natsumi	1			11	10
+ETC/PLAYSEL1.TA	8	128	0	96	32	22	Ayane	1			11	10
+ETC/PLAYSEL1.TA	8	0	32	96	32	22	Haruna	1			11	10
+ETC/PLAYSEL1.TA	8	96	32	160	32	22	Hired Sword	1			11	10
+ETC/PLAYSEL1.TA	8	0	64	224	32	22	Dolce Moore	1			11	10

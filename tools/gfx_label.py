@@ -1,4 +1,4 @@
-"""Letter English labels into graphics sheets: gfx/labels.tsv (path, entry, x, y, w, h, size, English, bold, align) ->
+"""Letter English labels into graphics sheets: gfx/labels.tsv (path, entry, x, y, w, h, size, English, bold, align, style, fill, shadow) ->
 gfx/<path>/<entry>.png, starting from the original TIM each time (so rerunning is idempotent).
 Each rect is cleared to index 0, then the text is drawn centred without anti-aliasing: stroke index FILL, a drop
 shadow index SHADOW one pixel right and down (the original lettering's style). size = font px height ('' = 12).
@@ -44,17 +44,25 @@ def main():
         m, sq = mask(r['en'], w, h, size, r.get('bold') == '1', r.get('align') == 'l')
         if sq:
             print('squeezed:', r['en'])
+        fill, shadow = int(r.get('fill') or FILL), int(r.get('shadow') or SHADOW)
         px, mp = im.load(), m.load()
+        grad = None
+        if r.get('style') == 'grad':   # fill colour per row = the original lettering's commonest colour on that row
+            import collections
+            grad = []
+            for yy in range(h):
+                c = collections.Counter(px[x + xx, y + yy] for xx in range(w) if px[x + xx, y + yy])
+                grad.append(c.most_common(1)[0][0] if c else FILL)
         for yy in range(h):
             for xx in range(w):
                 px[x + xx, y + yy] = 0
         for yy in range(h):
             for xx in range(w):
                 if mp[xx, yy]:
-                    px[x + xx, y + yy] = FILL
+                    px[x + xx, y + yy] = grad[yy] if grad else fill
                     for dx, dy in ((1, 0), (0, 1), (1, 1)):
                         if xx + dx < w and yy + dy < h and not mp[xx + dx, yy + dy]:
-                            px[x + xx + dx, y + yy + dy] = SHADOW
+                            px[x + xx + dx, y + yy + dy] = shadow
     for (path, e), im in imgs.items():
         out = os.path.join(gfx.SRC, path, f'{e:02d}.png')
         os.makedirs(os.path.dirname(out), exist_ok=True)
