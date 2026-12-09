@@ -1,2 +1,3 @@
 - references/platform-ps1.md: an in-place file write must stop at the next *directory* sector too, not just the next file start (ISO directories sit between files); a grown YAT_EV.ARC silently overwrote a directory. build.py now asserts directory sectors only change in LBA/size fields.
 - references/platform-ps1.md: credits/ending overlays can occupy the same RAM as a font hook overlay (STAFF.OL vs KANJI.OL here); use full-width SJIS there instead of the ASCII-pair hook.
+- references/pipeline.md: text units that append to an open window (no clear between them) start mid-line; wrap them from the real column or force a new line, else English glues sentences and splits words. Japanese never shows this.

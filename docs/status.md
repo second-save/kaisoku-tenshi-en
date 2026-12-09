@@ -13,11 +13,11 @@
 - Writer guard: files may not overwrite directory sectors (build asserts).
 - Release: tools/make_patch.py (xdelta, re-apply check, gates on check.py + polish.md), docs/release_readme.txt.
 
-## In progress
-- Art redraws by graphics agents (docs/graphics-brief.md): intro signs/captions, ending shop signs, stage signs
-  (survey: 28 high-importance textures; low ones like food-stall flags stay Japanese).
+- Art redraws (intro signs/captions/slip, ending signs/wreaths, stage signs) by graphics agents; intro visual QA ok
+  after the continued-text newline fix and OK/No padding.
+- Release v1.0 zip built locally: build/release/Kaisoku_Tenshi_EN_v1.0.zip (not published).
 
 ## Next
-- Re-import art, check TA sizes fit in place, cold-boot QA of intro scenes, then release zip (needs the user's OK
-  to publish under second-save).
-- Unverified in game: staff roll (full-width credits), area-clear results labels, TIME UP colours.
+- Not yet seen in game: staff roll, endings, Ayane/Haruna/Karin/Hired Sword routes past their first scene,
+  area-clear results screen, TIME UP colours. No debug warp tool yet (phase 2 skipped): add one before deeper QA.
+- Publishing (second-save/kaisoku-tenshi-en) waits for the user's OK.
