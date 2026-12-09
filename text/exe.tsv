@@ -13,15 +13,15 @@ addr	jp	en
 800b5e74	セーブは失敗しました	Save failed
 800b5e8c	メモリーカードが挿入されていません	No memory card
 800b5eb0	メモリーカードが初期化されていません	Card not formatted
-800b5ed8	初期化しますか？　はい／いいえ	Format?  Yes/No
+800b5ed8	初期化しますか？　はい／いいえ	Format?  OK/No
 800b5ef8	初期化中	Wait…
 800b5f04	初期化に失敗しました	Format fail
 800b5f1c	データが存在していません	No save data
 800b5f38	データが破壊されています	Data corrupt
 800b5f54	すでにデータが存在しています	Save exists.
 800b5f74	メモリーカードが差し替えられています	Card swapped
-800b5f9c	上書きしますか？　はい／いいえ	Replace? Yes/No
+800b5f9c	上書きしますか？　はい／いいえ	Replace? OK/No
 800b5fbc	空きブロックが足りません	Card is full
-800b5fd8	もう一度セーブしますか？　はい／いいえ	Save again?  Yes/No
-800b6000	もう一度ロードしますか？　はい／いいえ	Load again?  Yes/No
+800b5fd8	もう一度セーブしますか？　はい／いいえ	Save again?  OK/No
+800b6000	もう一度ロードしますか？　はい／いいえ	Load again?  OK/No
 800b6028	ロードしませんでした	Not loaded

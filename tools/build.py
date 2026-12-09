@@ -144,7 +144,14 @@ def main():
         kanji = hook.patch_kanji(disc.read_file('BIN/KANJI.OL'))
         exe_table(exe, 'BIN/KANJI.OL', w.write('BIN/KANJI.OL', kanji), len(kanji))
         hook.patch_exe(exe)
-    import exetext
+    import exetext, gfx
+
+    def put(path, data):   # graphics archives stay in place; the EXE table only lists some files
+        lba = w.write(path, data)
+        if path.replace('/', '\\').encode() + b'\0' in exe:
+            exe_table(exe, path, lba, len(data))
+        print(f'{path}: {len(data)} bytes')
+    gfx.apply(put)
     exetext.patch(exe, mark)
     w.write('SLPS_015.53', bytes(exe))
     w.f.close()

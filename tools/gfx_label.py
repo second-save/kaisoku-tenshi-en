@@ -1,0 +1,66 @@
+"""Letter English labels into graphics sheets: gfx/labels.tsv (path, entry, x, y, w, h, size, English, bold, align) ->
+gfx/<path>/<entry>.png, starting from the original TIM each time (so rerunning is idempotent).
+Each rect is cleared to index 0, then the text is drawn centred without anti-aliasing: stroke index FILL, a drop
+shadow index SHADOW one pixel right and down (the original lettering's style). size = font px height ('' = 12).
+  .venv/bin/python tools/gfx_label.py            (writes the PNGs, prints any label that had to be squeezed)"""
+import csv, os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+import gfx
+from PIL import Image, ImageDraw, ImageFont
+
+R = gfx.R
+TSV = os.path.join(R, 'gfx/labels.tsv')
+FONT = os.path.join(R, 'fonts/MPLUS1p-Regular.ttf')
+FONT_B = os.path.join(R, 'fonts/MPLUS1p-Bold.ttf')
+FILL, SHADOW = 12, 6
+
+
+def mask(text, w, h, size, bold=False, left=False):
+    """1-bit glyph mask of text, centred in w x h; squeezed horizontally if wider than w-1."""
+    f = ImageFont.truetype(FONT_B if bold else FONT, size)
+    l, t, r, b = f.getbbox(text)
+    tw, th = r - l, b - t
+    im = Image.new('1', (tw, th))
+    ImageDraw.Draw(im).text((-l, -t), text, font=f, fill=1)
+    squeezed = tw > w - 1
+    if squeezed:
+        im = im.resize((w - 1, th), Image.NEAREST)
+    out = Image.new('1', (w, h))
+    out.paste(im, (2 if left else (w - 1 - im.width) // 2, max(0, (h - 1 - th) // 2)))
+    return out, squeezed
+
+
+def main():
+    imgs = {}
+    for r in csv.DictReader(open(TSV, encoding='utf-8'), delimiter='\t'):
+        if not r['path'] or r['path'].startswith('#'):
+            continue
+        key = (r['path'], int(r['entry']))
+        if key not in imgs:
+            imgs[key] = gfx.to_png(gfx.entry(*key)[0])
+        im = imgs[key]
+        x, y, w, h = (int(r[k]) for k in ('x', 'y', 'w', 'h'))
+        size = int(r['size'] or 12)
+        m, sq = mask(r['en'], w, h, size, r.get('bold') == '1', r.get('align') == 'l')
+        if sq:
+            print('squeezed:', r['en'])
+        px, mp = im.load(), m.load()
+        for yy in range(h):
+            for xx in range(w):
+                px[x + xx, y + yy] = 0
+        for yy in range(h):
+            for xx in range(w):
+                if mp[xx, yy]:
+                    px[x + xx, y + yy] = FILL
+                    for dx, dy in ((1, 0), (0, 1), (1, 1)):
+                        if xx + dx < w and yy + dy < h and not mp[xx + dx, yy + dy]:
+                            px[x + xx + dx, y + yy + dy] = SHADOW
+    for (path, e), im in imgs.items():
+        out = os.path.join(gfx.SRC, path, f'{e:02d}.png')
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        im.save(out)
+        print(out)
+
+
+if __name__ == '__main__':
+    main()
