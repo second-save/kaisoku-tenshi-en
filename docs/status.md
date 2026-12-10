@@ -28,6 +28,7 @@
 - 2026-12-10 tour visually reviewed (141 sheets, 6 reviewers); fixes after it (explicit line breaks, 2A reset, 2 text
   edits) spot-checked only, not re-toured. Release zip rebuilt (build 5c277600...). Not reached by the warp:
   stage scripts AYA 23/37, HARU 23/35, NATU 23/24 (stall even with op 05 skipped).
-- Open question for the user: game art spells "Natumi" (name card, door plate); script uses Natsumi.
+- Natsumi's door plate (VIS/OP/N_OPCG2.TA #1, original romaji "Natumi") redrawn as "Natsumi" on the user's ruling
+  (tools/gfx_art_plate.py); seen in game.
 - Not yet seen in game: area-clear results screen, TIME UP colours.
 - Publishing (second-save/kaisoku-tenshi-en) waits for the user's OK.
