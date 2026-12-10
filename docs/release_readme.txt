@@ -30,13 +30,14 @@ What's translated
 - Menus drawn as pictures: title menu, options, pause menu, character select names, stage results, TIME UP.
 - Signs, captions and props in the story scenes and endings, and the readable signs in the stages.
 - Memory card messages, item messages and the staff credits (Western name order).
+- Subtitles for the voiced intro video (Natsumi's business log after the opening song).
 
 Left in Japanese
 ----------------
-- The voices: they have no subtitles in the original either.
+- The voices in the story scenes: they have no subtitles in the original either.
 - The 快速天使 logo.
 - Small background clutter in a few stages (food-stall flags, billboards, a tiny station sign).
-- The newspaper captions in the attract-mode demo (a video).
+- The on-screen text in the intro video (newspaper, signs, name captions, graph labels).
 
 Credits
 -------

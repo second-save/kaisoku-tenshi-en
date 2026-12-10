@@ -39,7 +39,7 @@
   whole-frame replace, black box on the macroblock grid; partial-replace kept the coarse quantization = mush).
   Decoded back: mean error <= 3 on all 1298 frames; seen playing in PCSX-Redux (tools/routes/op_movie.txt).
   OPENING.STR is the song (not subtitled). On-screen Japanese in OP0 (signs, newspaper, graph labels) not covered.
-  Not in the v1.0 patch: needs a v1.1 release.
+  Released as v1.1 (build 28502c2b641453fa6f0890698f238fc45ee951a7, patch SHA-1 08bf38ae6d2d2543681f8c46739ff3eda2eb2af2).
 
 ## Published (2026-12-10)
 - https://github.com/second-save/kaisoku-tenshi-en, release v1.0 (build 338508878f00f895eaa97408857898f3fdbaaf94,

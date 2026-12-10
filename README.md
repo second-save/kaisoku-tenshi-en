@@ -23,8 +23,9 @@ your own copy of the Japanese disc.
 | Signs, captions and props in story scenes and endings, readable signs in the stages | English |
 | Memory card and item messages | English |
 | Staff credits | English, Western name order |
-| Voices | Japanese, unsubtitled (as in the original) |
-| The 快速天使 logo, small background clutter in a few stages, newspaper captions in the attract-mode video | Japanese |
+| Voiced intro video (Natsumi's business log) | English subtitles (v1.1) |
+| Voices in story scenes | Japanese, unsubtitled (as in the original) |
+| The 快速天使 logo, small background clutter in a few stages, on-screen text in the intro video (newspaper, signs, graph labels) | Japanese |
 
 Names follow Japanese order with no honorifics; 社長 is "Boss Karin" or "President Karin" by context.
 
