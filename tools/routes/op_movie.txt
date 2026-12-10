@@ -1,0 +1,8 @@
+1500 -
+4 start
+200 -
+4 start
+400 -
+4 right
+30 -
+4 circle

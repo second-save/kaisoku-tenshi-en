@@ -188,6 +188,8 @@ def main():
     exetext.patch(exe, mark)
     w.write('SLPS_015.53', bytes(exe))
     w.f.close()
+    import fmvsubs
+    fmvsubs.apply(OUT)   # English subtitles burned into OP0.STR (voiced intro log)
     # guard: directory sectors may differ from the original only in records' LBA/size fields
     built = Disc(OUT)
     for d in sorted({v[2] for v in disc.files.values()}):
