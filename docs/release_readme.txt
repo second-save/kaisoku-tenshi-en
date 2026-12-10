@@ -36,6 +36,8 @@ Left in Japanese
 - The voices: they have no subtitles in the original either.
 - The 快速天使 logo.
 - Small background clutter in a few stages (food-stall flags, billboards, a tiny station sign).
+- The newspaper captions in the attract-mode demo (a video).
+- The game's own romaji on name cards and door plates ("Natumi").
 
 Credits
 -------

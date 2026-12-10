@@ -24,7 +24,7 @@ def windows(ops):
     """Yield (op index of window start, rows used) for each window."""
     start, rows, col = 0, 1, 0
     for o, op in enumerate(ops):
-        if op.code == 0x0E or op.code == 0x14 or (op.code == 0x13 and op.args[0]):
+        if op.code in (0x0E, 0x14, 0x2A) or (op.code == 0x13 and op.args[0]):   # 2A: picture change clears the window
             yield start, rows
             start, rows, col = o, 1, 0
         elif op.code == 0x02:

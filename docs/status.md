@@ -17,7 +17,14 @@
   after the continued-text newline fix and OK/No padding.
 - Release v1.0 zip built locally: build/release/Kaisoku_Tenshi_EN_v1.0.zip (not published).
 
+- 2026-12-10: debug warp (tools/debug/warp.lua, docs/re/warp.md) + tour (tools/debug/tour.py): every character's
+  scenes, stage scripts (6 per job), both endings + staff roll. Fixes from it: phone/radio window (op 13 type 6) is
+  16 cells (216 lines re-wrapped); no one-word last lines (wrap.py, 239 lines); credits as ASCII pairs; staff-roll
+  string buffer limit 0x800 -> 0x900 in STAFF.OL (English credits crashed with STRING BUFFER OVER at the end).
+  Warp artefacts, same on the JP disc: AYA/HARU ending 42 and KARI ending 43 stop on the CON-GRATS picture,
+  texture page behind HARU ending 43, game drops into a stage after the roll.
+
 ## Next
-- Not yet seen in game: staff roll, endings, Ayane/Haruna/Karin/Hired Sword routes past their first scene,
-  area-clear results screen, TIME UP colours. No debug warp tool yet (phase 2 skipped): add one before deeper QA.
+- Visual QA of the 2026-12-10 tour (work/qa/manifest.tsv, docs/visual-qa-brief.md), then rebuild the release zip.
+- Not yet seen in game: area-clear results screen, TIME UP colours.
 - Publishing (second-save/kaisoku-tenshi-en) waits for the user's OK.

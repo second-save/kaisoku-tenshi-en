@@ -35,6 +35,9 @@ def encode(s, kind='text', box='scene'):
         raise ValueError(f'non-ASCII in English text: {bad!r} in {s!r}')
     cells = CELLS.get(box, LINE_CELLS)
     ls = lines(s, 2 * cells)
+    short = lines(s, 2 * cells - 2)   # avoid exactly-full rows: they lean on the engine's auto-wrap (space dropped)
+    if len(short) <= len(ls):
+        ls = short
     out = b''
     for i, l in enumerate(ls):
         b = l.encode('ascii')
