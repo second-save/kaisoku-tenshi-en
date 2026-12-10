@@ -11,7 +11,7 @@ KIND = {0x02: 'text', 0x07: 'label', 0x1D: 'name', 0x29: 'text'}
 OUT = os.path.join(R, 'text/script.tsv')
 
 
-BOX = {1: 'stage', 5: 'scene', 6: 'scene'}   # op 13 window type -> box (16 or 21 cells per line)
+BOX = {1: 'stage', 5: 'scene', 6: 'stage'}   # op 13 window type -> box (16 or 21 cells per line); 6 = phone/radio, 16 cells (seen in NATU:5)
 
 
 def units(ops, with_box=False):

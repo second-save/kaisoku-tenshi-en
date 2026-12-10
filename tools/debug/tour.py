@@ -26,6 +26,10 @@ def plan():
             jobs[f'{a}-ending{e}'] = (a, 'ending', [(e, 200)])
             continue
         jobs.setdefault(f'{a}-{kind}', (a, kind, []))[2].append((e, sum(c.values())))
+    for k in [k for k in jobs if k.endswith('-stage')]:   # stage chains are long and slow under --debugger: 6 per job
+        a, kind, sc = jobs.pop(k)
+        for i in range(0, len(sc), 6):
+            jobs[f'{k}{i // 6 + 1}'] = (a, kind, sc[i:i + 6])
     return jobs
 
 
@@ -48,9 +52,9 @@ def run(name, a, kind, scripts, depth=0):
     else:
         stand_in = 3 if a != 'KARI' else 0   # a 2-line scene script in place of the intro
         swaps = f'41:{stand_in},0:{ids[0]}'
-    frames = 3500 + sum(n * 70 + 400 for _, n in scripts)
+    frames = 3500 + sum(n * 70 + 150 for _, n in scripts)
     cmd = ['sh', os.path.join(R, 'tools', 'run.sh'), out, '--route', os.path.join(R, 'tools', 'routes', 'natsumi_to_intro.txt'),
-           '--frames', str(frames), '--timeout', '5400', '--debugger', '--mash', '56', '--mash-key', 'circle', '--shot-every', '28',
+           '--frames', str(frames), '--timeout', '900', '--debugger', '--mash', '56', '--mash-key', 'circle', '--shot-every', '28',
            '--script', os.path.join(R, 'tools', 'debug', 'warp.lua'), '--var', f'CHAR={CHAR[a]}',
            '--var', f"SWAPS='{swaps}'", '--var', f"QUEUE='{','.join(map(str, ids[1:]))}'", '--var', 'NOWAIT=1']
     if kind == 'ending':   # the real entry, staff roll included; no swaps, no wait-skipping
@@ -62,7 +66,7 @@ def run(name, a, kind, scripts, depth=0):
     subprocess.run([sys.executable, os.path.join(SKILL, 'scripts', 'sheet.py'), out, '--from', '3300', '--changed', '0.02',
                     '--out', os.path.join(out, 'sheet.png')], capture_output=True)
     res = f'{name}: exit {p.returncode}, {len(ids)} scripts, frames {frames}' + (f', stalled/unreached {left}' if left else '')
-    if left and depth < 3 and left != ids[:1]:
+    if left and depth < 1 and left != ids[:1]:
         # retry them from a fresh boot, dropping a first script that stalls again
         again = [x for x in scripts if x[0] in left]
         if depth and again and again[0][0] == ids[0]:

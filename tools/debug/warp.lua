@@ -33,7 +33,8 @@ L.on_exec(0x8006F4F0, function()
   local m = PCSX.getMemPtr(); local a = 0x801E838C - 0x80000000
   m[a] = CHAR; m[a + 1] = 0; m[a + 2] = 0; m[a + 3] = 0
 end)
--- NOWAIT=1: script ops that wait on the stage (18 event, 1A condition, 03 move) become no-ops (06) when reached,
+-- NOWAIT=1: script ops that wait on the stage (18 event, 1A condition, 03 move, 05 native
+-- handler: some never return outside their stage) become no-ops (06) when reached,
 -- so a stage script swapped in out of context runs to its end. Debug only: actors may not move.
 -- QUEUE='5,11,35': when the running script ends (op 01), jump to the next one in the list (pointer table 0x800E7E90).
 local queue = {}
@@ -44,9 +45,9 @@ local function jump(m, p, nx, why)
   for i = 0, 3 do m[p - 4 + i] = m[t + i]; m[p + i] = m[t + i] end   -- +0x264 base, +0x268 PC
   L.log(string.format("f%d queue script %d%s", L.frame, nx, why))
 end
--- Watchdog: a queued run whose script PC hasn't moved for 400 frames skips to the next script.
+-- Watchdog: a queued run whose script PC hasn't moved for 150 frames skips to the next script.
 L.on_frame(function(f)
-  if st == nil or #queue == 0 or f - lastmove < 400 then return end
+  if st == nil or #queue == 0 or f - lastmove < 150 then return end
   lastmove = f
   jump(PCSX.getMemPtr(), st, table.remove(queue, 1), " (stalled)")
 end)
@@ -65,7 +66,7 @@ L.on_exec(0x80078788, function()
     return
   end
   if NOWAIT == nil then return end
-  local n = ({[0x18] = 1, [0x1A] = 2, [0x03] = 2})[op]
+  local n = ({[0x18] = 1, [0x1A] = 2, [0x03] = 2, [0x05] = 1})[op]
   if n == nil then return end
   for i = 0, n - 1 do m[pc + 4 * i] = 6; m[pc + 4 * i + 1] = 0 end
   L.log(string.format("f%d nowait op %02X", L.frame, op))

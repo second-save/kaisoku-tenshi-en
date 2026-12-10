@@ -45,28 +45,28 @@ NATU:4:66	text	stage	ぐふふー…。	Guhuhuu…
 NATU:4:69	text	stage	わかる？	Figured it out, huh?
 NATU:5:0	name	scene	夏実	Natsumi
 NATU:5:1	name	scene	華鈴	Karin
-NATU:5:25	text	scene	はい・華鈴よ。	Yes, Karin speaking.
-NATU:5:42	text	scene	華鈴社長！待ち伏せを受けました！	Boss Karin! I was ambushed!
-NATU:5:54	text	scene	えっ？何ですって！	What? What did you say!?
-NATU:5:58	text	scene	何とか切り抜けましたが状況が判りません。	I got through somehow, but I don't know what's going on.
-NATU:5:61	text	scene	山道で追っ手を振り切って鉄道に向かいます。	I'll lose my pursuers on the mountain path and head for the railway.
-NATU:5:71	text	scene	わっわかったわッ！じゃっ　気を付けて。	G-got it! Well, be careful.
-NATU:5:74	text	scene	何か判ったら知らせるわッ。	I'll let you know if I find anything.
-NATU:5:78	text	scene	はいッ！！	Yes, ma'am!!
-NATU:5:83	text	scene	華鈴社長！待ち伏せを受けました！	Boss Karin! I was ambushed!
-NATU:5:95	text	scene	えっ？何ですって！	What? What did you say!?
-NATU:5:99	text	scene	何とか切り抜けましたが状況が判りません。	I got through somehow, but I don't know what's going on.
-NATU:5:102	text	scene	山道で追っ手を振り切って鉄道に向かいます。	I'll lose my pursuers on the mountain path and head for the railway.
-NATU:5:112	text	scene	わかったわッ！気を付けてね。	Got it! Be careful, okay?
-NATU:5:115	text	scene	何か判ったら知らせるわッ！	I'll let you know if I find anything!
-NATU:5:119	text	scene	はいッ。	Yes, ma'am.
-NATU:5:124	text	scene	華鈴社長！待ち伏せを受けました！	Boss Karin! I was ambushed!
-NATU:5:136	text	scene	えっ？何ですって！	What? What did you say!?
-NATU:5:146	text	scene	何とか切り抜けましたが状況が判りません。	I got through somehow, but I don't know what's going on.
-NATU:5:149	text	scene	山道で追っ手を振り切って鉄道に向かおうと思います。	I'll shake them on the mountain path, then head for the railway.
-NATU:5:159	text	scene	そうね、わかったわッ！気を付けて。	Right, understood! Be careful.
-NATU:5:162	text	scene	何か判ったら知らせるわッ！	I'll let you know if I find anything!
-NATU:5:166	text	scene	はい。	Okay.
+NATU:5:25	text	stage	はい・華鈴よ。	Yes, Karin speaking.
+NATU:5:42	text	stage	華鈴社長！待ち伏せを受けました！	Boss Karin! I was ambushed!
+NATU:5:54	text	stage	えっ？何ですって！	What? What did you say!?
+NATU:5:58	text	stage	何とか切り抜けましたが状況が判りません。	I got through somehow, but I don't know what's going on.
+NATU:5:61	text	stage	山道で追っ手を振り切って鉄道に向かいます。	I'll lose them on the mountain path, then head for the railway.
+NATU:5:71	text	stage	わっわかったわッ！じゃっ　気を付けて。	G-got it! Well, be careful.
+NATU:5:74	text	stage	何か判ったら知らせるわッ。	I'll let you know if I find anything.
+NATU:5:78	text	stage	はいッ！！	Yes, ma'am!!
+NATU:5:83	text	stage	華鈴社長！待ち伏せを受けました！	Boss Karin! I was ambushed!
+NATU:5:95	text	stage	えっ？何ですって！	What? What did you say!?
+NATU:5:99	text	stage	何とか切り抜けましたが状況が判りません。	I got through somehow, but I don't know what's going on.
+NATU:5:102	text	stage	山道で追っ手を振り切って鉄道に向かいます。	I'll lose them on the mountain path, then head for the railway.
+NATU:5:112	text	stage	わかったわッ！気を付けてね。	Got it! Be careful, okay?
+NATU:5:115	text	stage	何か判ったら知らせるわッ！	I'll let you know if I find anything!
+NATU:5:119	text	stage	はいッ。	Yes, ma'am.
+NATU:5:124	text	stage	華鈴社長！待ち伏せを受けました！	Boss Karin! I was ambushed!
+NATU:5:136	text	stage	えっ？何ですって！	What? What did you say!?
+NATU:5:146	text	stage	何とか切り抜けましたが状況が判りません。	I got through somehow, but I don't know what's going on.
+NATU:5:149	text	stage	山道で追っ手を振り切って鉄道に向かおうと思います。	I'll shake them on the mountain path, then head for the railway.
+NATU:5:159	text	stage	そうね、わかったわッ！気を付けて。	Right, understood! Be careful.
+NATU:5:162	text	stage	何か判ったら知らせるわッ！	I'll let you know if I find anything!
+NATU:5:166	text	stage	はい。	Okay.
 NATU:6:0	name	scene	夏実	Natsumi
 NATU:6:1	name	scene	雇われ	Hired Sword
 NATU:6:17	text	stage	くっくっくっ！今度は逃さんぞ！	Heh heh heh! You won't escape this time!
@@ -108,22 +108,22 @@ NATU:11:19	text	stage	さあっ　先を急がなくっちゃ！	Okay, gotta hur
 NATU:11:26	text	stage	ふう。なんとか外に出られたわ…。	Phew. Made it outside somehow…
 NATU:11:32	text	stage	やったー！外なのねぇぇ…！	Yay! Fresh air at laaast…!
 NATU:11:43	text	stage	ん？	Hm?
-NATU:11:59	text	scene	夏実！私よ。書類の中身がわかったわ。	Natsumi! It's me. I found out what's in the papers.
-NATU:11:67	text	scene	何ですか？	What is it?
-NATU:11:77	text	scene	はづき鉄道独自の、新型フレイ機関の設計図よ！	Blueprints for Hazuki Railway's own new Frey Engine!
-NATU:11:81	text	scene	…じゃあ、今までの妨害は…。	…Then all the sabotage so far…
-NATU:11:85	text	scene	そう。現在、フレイ機関の市場を独占している…。	Yes. The company that monopolizes the Frey Engine market…
-NATU:11:95	text	scene	こんごう重工！？	Kongou Heavy Industries!?
-NATU:11:99	text	scene	そう考えるのが自然ね。	That's the natural conclusion.
-NATU:11:103	text	scene	…。	…
-NATU:11:107	text	scene	とにかく相手が悪いわ！	Anyway, they're too dangerous to cross!
-NATU:11:110	text	scene	事情を話して、警察に保護してもらいなさい。	Explain everything and ask the police for protection.
-NATU:11:120	text	scene	でも社長もう少しで目的地です！	But Boss, I'm almost at the destination!
-NATU:11:123	text	scene	行かせて下さい！	Please let me go on!
-NATU:11:127	text	scene	・・・	…
-NATU:11:130	text	scene	わかったわ。夏実がそこまで言うのなら。	All right. If you feel that strongly, Natsumi.
-NATU:11:133	text	scene	でも無理はしないでね。	But don't push yourself.
-NATU:11:137	text	scene	はいっ！！	Yes, ma'am!!
+NATU:11:59	text	stage	夏実！私よ。書類の中身がわかったわ。	Natsumi! It's me. I found out what's in the papers.
+NATU:11:67	text	stage	何ですか？	What is it?
+NATU:11:77	text	stage	はづき鉄道独自の、新型フレイ機関の設計図よ！	Blueprints for Hazuki Railway's own new Frey Engine!
+NATU:11:81	text	stage	…じゃあ、今までの妨害は…。	…Then all the sabotage so far…
+NATU:11:85	text	stage	そう。現在、フレイ機関の市場を独占している…。	Yes. The firm that monopolizes the Frey Engine market…
+NATU:11:95	text	stage	こんごう重工！？	Kongou Heavy Industries!?
+NATU:11:99	text	stage	そう考えるのが自然ね。	That's the natural conclusion.
+NATU:11:103	text	stage	…。	…
+NATU:11:107	text	stage	とにかく相手が悪いわ！	Anyway, they're too dangerous to cross!
+NATU:11:110	text	stage	事情を話して、警察に保護してもらいなさい。	Explain everything and ask the police for protection.
+NATU:11:120	text	stage	でも社長もう少しで目的地です！	But Boss, I'm almost at the destination!
+NATU:11:123	text	stage	行かせて下さい！	Please let me go on!
+NATU:11:127	text	stage	・・・	…
+NATU:11:130	text	stage	わかったわ。夏実がそこまで言うのなら。	All right. If you feel that strongly, Natsumi.
+NATU:11:133	text	stage	でも無理はしないでね。	But don't push yourself.
+NATU:11:137	text	stage	はいっ！！	Yes, ma'am!!
 NATU:12:0	name	scene	夏実	Natsumi
 NATU:12:1	name	scene	雇われ	Hired Sword
 NATU:12:12	text	stage	ふふっ　お遊びは終わりだ！	Heh heh. Playtime's over!
@@ -337,16 +337,16 @@ NATU:35:1	name	scene	ドルチェ	Dolce
 NATU:35:2	name	scene	こんごう	Kongou
 NATU:35:24	text	stage	こっこんなばかなー！	Th-this can't be!
 NATU:35:29	text	stage	こっこんなばかなー！	Th-this can't be!
-NATU:35:47	text	scene	はい。夏実さん。	Here you go, Natsumi.
-NATU:35:55	text	scene	あ…有難うごさいます！	Th… thank you!
-NATU:35:59	text	scene	！？どうして私の名前を？	!? How do you know my name?
-NATU:35:69	text	scene	え？あっ！そっそれは…	Huh? Oh! W-well, that's…
-NATU:35:72	text	scene	ある人に、あなたの事を頼まれたの…。	Someone asked me to look out for you…
-NATU:35:76	text	scene	あるひと？	Someone?
-NATU:35:80	text	scene	いやその…。	I mean, um…
-NATU:35:88	text	scene	そんな事より夏実さん？	Never mind that, Natsumi.
-NATU:35:91	text	scene	この事件、まだ終わってないわよッ！	This case isn't over yet!
-NATU:35:95	text	scene	え？	Huh?
+NATU:35:47	text	stage	はい。夏実さん。	Here you go, Natsumi.
+NATU:35:55	text	stage	あ…有難うごさいます！	Th… thank you!
+NATU:35:59	text	stage	！？どうして私の名前を？	!? How do you know my name?
+NATU:35:69	text	stage	え？あっ！そっそれは…	Huh? Oh! W-well, that's…
+NATU:35:72	text	stage	ある人に、あなたの事を頼まれたの…。	Someone asked me to look out for you…
+NATU:35:76	text	stage	あるひと？	Someone?
+NATU:35:80	text	stage	いやその…。	I mean, um…
+NATU:35:88	text	stage	そんな事より夏実さん？	Never mind that, Natsumi.
+NATU:35:91	text	stage	この事件、まだ終わってないわよッ！	This case isn't over yet!
+NATU:35:95	text	stage	え？	Huh?
 NATU:37:0	name	scene	夏実	Natsumi
 NATU:37:1	name	scene	ドルチェ	Dolce
 NATU:37:2	name	scene	弟子	Apprentice
@@ -396,7 +396,7 @@ NATU:41:9	text	scene	前略、お父様。お母様。お元気だったでし�
 NATU:41:14	text	scene	時がたつのは早いもので、体一つ、着のみ気のままで私が家を飛び出してから早二年。	Two years since I ran off on a whim with just the clothes on my back. Time flies!
 NATU:41:20	text	scene	結構いろんな苦労がありましたが、今は家を出たことを後悔はしていません。	It's been tough at times, but I don't regret leaving home one bit.
 NATU:41:23	text	scene	だって…。	Because…
-NATU:41:27	text	scene	だって、あの素敵な華鈴社長に出会えたんですもの！	Because I got to meet the wonderful Boss Karin!
+NATU:41:27	text	scene	だって、あの素敵な華鈴社長に出会えたんですもの！	I got to meet the wonderful Boss Karin!
 NATU:41:31	text	scene	私は今、華鈴社長の家に住込みで働いています。	Right now I live and work at Boss Karin's house.
 NATU:41:40	text	scene	華鈴社長は、科学と魔術に精通した才女で、お料理も美味しいし美人でパワフルでクリエイティブでとっても本当に素敵な人です。	A genius at science and magic, great cook, gorgeous, powerful, creative, wonderful!
 NATU:41:47	text	scene	特に社長の中華クレープは、もおォ～絶品の一言です！	And her Chinese crepes are sooo divine!
@@ -594,32 +594,32 @@ AYA:4:75	text	stage	でもやっぱブッ殺ぉぉす！！！	But I'm gonna kil
 AYA:4:80	text	stage	そんな事だと思った…！	I knew it…!
 AYA:5:0	name	scene	絢音	Ayane
 AYA:5:1	name	scene	華鈴	Karin
-AYA:5:44	text	scene	はい・華鈴よ。	Hello, Karin speaking.
-AYA:5:61	text	scene	あ・社長ォ？待ち伏せを受けちゃいました！	Oh, Boss? I got ambushed!
-AYA:5:73	text	scene	えっ？	What?
-AYA:5:77	text	scene	いや、心配要りませんよ。ただの山賊です！	Oh, no need to worry. Just bandits!
-AYA:5:80	text	scene	これから最短ルートで鉄道に向かいまーす！	I'm taking the shortest route to the railway now!
-AYA:5:90	text	scene	え？そっそう分かったわ…気を付けて。	Oh? R-right, I see… Be careful.
-AYA:5:93	text	scene	また何かあったら、すぐに知らせてねッ！	If anything else happens, tell me right away!
-AYA:5:97	text	scene	イエス・サー！	Yes, sir!
-AYA:5:114	text	scene	あ・社長ォ？待ち伏せを受けちゃいました！	Oh, Boss? I got ambushed!
-AYA:5:126	text	scene	えっ？何ですって！	What? What did you say!
-AYA:5:130	text	scene	いや、心配要りませんよ。ただの山賊ですから！	Oh, no need to worry. They're just bandits!
-AYA:5:133	text	scene	これから最短ルートで鉄道に向かいますね！	I'll take the shortest route to the railway!
-AYA:5:143	text	scene	そっ　そう分かったわ…気を付けて！	R-right, I see… Be careful!
-AYA:5:146	text	scene	何かあったら、すぐに知らせるのよッ！	If anything happens, report it at once!
-AYA:5:150	text	scene	はーい！	Okaaay!
-AYA:5:167	text	scene	あ・社長ォ！？待ち伏せを受けちゃいました！	Oh, Boss!? I got ambushed!
-AYA:5:179	text	scene	ええっ！？何ですって！	Whaaat!? What did you say!
-AYA:5:183	text	scene	いや、山賊は軽く蹴散らしてやったんですけど…。	Well, I kicked the bandits around easily, but…
-AYA:5:193	text	scene	あッ！いや・何でもないですぅ！	Ah! No, it's nothing!
-AYA:5:203	text	scene	そ・そう。	I-I see.
-AYA:5:206	text	scene	…とにかく、もし配達が困難なら…	…Anyway, if the delivery gets too hard…
-AYA:5:209	text	scene	夏実と交代してもらいなさい。	have Natsumi take over.
-AYA:5:219	text	scene	えっ！！夏実！？	What!! Natsumi!?
-AYA:5:222	text	scene	いやっ　へ…平気です！	N-no, I-I'm fine!
-AYA:5:225	text	scene	あっそろそろ行かなきゃ！報告終わりー！	Oh, gotta go! End of report!
-AYA:5:229	text	scene	ちっちょっと！絢音…！？	H-hey, wait! Ayane…!?
+AYA:5:44	text	stage	はい・華鈴よ。	Hello, Karin speaking.
+AYA:5:61	text	stage	あ・社長ォ？待ち伏せを受けちゃいました！	Oh, Boss? I got ambushed!
+AYA:5:73	text	stage	えっ？	What?
+AYA:5:77	text	stage	いや、心配要りませんよ。ただの山賊です！	Oh, no need to worry. Just bandits!
+AYA:5:80	text	stage	これから最短ルートで鉄道に向かいまーす！	I'm taking the shortest route to the railway now!
+AYA:5:90	text	stage	え？そっそう分かったわ…気を付けて。	Oh? R-right, I see… Be careful.
+AYA:5:93	text	stage	また何かあったら、すぐに知らせてねッ！	If anything else happens, tell me right away!
+AYA:5:97	text	stage	イエス・サー！	Yes, sir!
+AYA:5:114	text	stage	あ・社長ォ？待ち伏せを受けちゃいました！	Oh, Boss? I got ambushed!
+AYA:5:126	text	stage	えっ？何ですって！	What? What did you say!
+AYA:5:130	text	stage	いや、心配要りませんよ。ただの山賊ですから！	Oh, no need to worry. They're just bandits!
+AYA:5:133	text	stage	これから最短ルートで鉄道に向かいますね！	I'll take the shortest route to the railway!
+AYA:5:143	text	stage	そっ　そう分かったわ…気を付けて！	R-right, I see… Be careful!
+AYA:5:146	text	stage	何かあったら、すぐに知らせるのよッ！	If anything happens, report it at once!
+AYA:5:150	text	stage	はーい！	Okaaay!
+AYA:5:167	text	stage	あ・社長ォ！？待ち伏せを受けちゃいました！	Oh, Boss!? I got ambushed!
+AYA:5:179	text	stage	ええっ！？何ですって！	Whaaat!? What did you say!
+AYA:5:183	text	stage	いや、山賊は軽く蹴散らしてやったんですけど…。	Well, I kicked the bandits around easily, but…
+AYA:5:193	text	stage	あッ！いや・何でもないですぅ！	Ah! No, it's nothing!
+AYA:5:203	text	stage	そ・そう。	I-I see.
+AYA:5:206	text	stage	…とにかく、もし配達が困難なら…	…Anyway, if the delivery gets too hard…
+AYA:5:209	text	stage	夏実と交代してもらいなさい。	have Natsumi take over.
+AYA:5:219	text	stage	えっ！！夏実！？	What!! Natsumi!?
+AYA:5:222	text	stage	いやっ　へ…平気です！	N-no, I-I'm fine!
+AYA:5:225	text	stage	あっそろそろ行かなきゃ！報告終わりー！	Oh, gotta go! End of report!
+AYA:5:229	text	stage	ちっちょっと！絢音…！？	H-hey, wait! Ayane…!?
 AYA:5:245	text	stage	ふう…。	Phew…
 AYA:5:248	text	stage	夏実に貸しを作るなんて冗談じゃない！	Owe Natsumi a favor? No way!
 AYA:6:0	name	scene	絢音	Ayane
@@ -674,53 +674,53 @@ AYA:11:27	text	stage	はあー！やっぱ外の空気が一番ね！	Haah! Noth
 AYA:11:34	text	stage	やったー！外ぉ～…！	Yay! Outside…!
 AYA:11:40	text	stage	さすがに、もう外に出らんないんじゃないかと思ったわ…。	I was starting to think I'd never get out of there…
 AYA:11:51	text	stage	ん？	Hm?
-AYA:11:93	text	scene	はいはーいっ。こちら絢音ちゃん！	Hello-o! Ayane speaking!
-AYA:11:100	text	scene	はいはいぢゃないわよッ！	Don't you "hello-o" me!
-AYA:11:103	text	scene	どこ行ってんのアンタはッ！！	Where on earth did you wander off to?!
-AYA:11:107	text	scene	何だ夏実かぁ…何か用？	Oh, it's just Natsumi… What do you want?
-AYA:11:111	text	scene	何か用じゃないっ！	Don't you "what do you want" me!
-AYA:11:116	text	scene	はぁーい、絢音です！	Hiii, Ayane here!
-AYA:11:123	text	scene	絢音！私よッ！今どこ！？	Ayane! It's me! Where are you?!
-AYA:11:127	text	scene	何だ夏実か…何よ、やぶから棒にぃ！	Oh, it's Natsumi… What, out of nowhere?
-AYA:11:131	text	scene	何って…！	What do you mean, "what"…!
-AYA:11:136	text	scene	あーい、だれー？	Yeah, who is it?
-AYA:11:143	text	scene	私よ！私！	It's me! Me, me!
-AYA:11:146	text	scene	アンタいまドコにいんの！？	Where are you right now?!
-AYA:11:156	text	scene	え？　和多　志さん？	Huh? Your name is "Mimi"?
-AYA:11:160	text	scene	んー　変わった御名前ですねぇ…。	Hmm, what an unusual name…
-AYA:11:170	text	scene	…ケンカ売ってんのアンタ！	…Are you looking for a fight?!
-AYA:11:180	text	scene	やーねー！冗談もわかんないのかしら…？	Ugh! Can't you even take a joke…?
-AYA:11:190	text	scene	ふー…。分かりたくも無いわよ！	Phew… I don't WANT to take your jokes!
-AYA:11:194	text	scene	あっ！そんな事より…。	Ah! More importantly…
-AYA:11:205	text	scene	驚いたわよ！華鈴社長からいきなり連絡もらって！	You scared me! Boss Karin suddenly called me!
-AYA:11:209	text	scene	連絡ぅ？	Called you?
-AYA:11:213	text	scene	え？誰かに待ち伏せされたって…。	She said someone ambushed you…
-AYA:11:223	text	scene	…ああ、あれ！	…Oh, that!
-AYA:11:226	text	scene	別に大した事じゃないわよ！	It was no big deal!
-AYA:11:229	text	scene	山賊とか追剥ぎとかがほんの２・３百人出ただけ…。	Just two or three hundred bandits and highwaymen…
-AYA:11:233	text	scene	ま・私にかかれば赤子も同ぉ然だったけどね！	Child's play for someone like me, of course!
-AYA:11:236	text	scene	ほーほほほほほっ！！	Ohohohohoho!!
-AYA:11:240	text	scene	はいはい…冗談はもういいから！	Yeah, yeah… Enough with the jokes!
-AYA:11:249	text	scene	とにかく！	Anyway!
-AYA:11:258	text	scene	少しでも危険があるのならそこで待ってなさい！	If there's any danger at all, wait right there!
-AYA:11:261	text	scene	私が代わりに配達するわッ！	I'll make the delivery instead!
-AYA:11:271	text	scene	何よそれ。	What's that supposed to mean?
-AYA:11:274	text	scene	心配ないって言ってるでしょっ！	I told you there's nothing to worry about!
-AYA:11:278	text	scene	信用出来ない！	I don't trust you!
-AYA:11:288	text	scene	…。	…
-AYA:11:291	text	scene	ふーん。でもなぁー。	Hmm. Well, I dunno…
-AYA:11:295	text	scene	なによ！	What?!
-AYA:11:299	text	scene	私の足なら、夏実が来るまでに	With my legs, by the time you get here,
-AYA:11:302	text	scene	こっから３００往復は出来ちゃうのになー。	I could run there and back 300 times.
-AYA:11:305	text	scene	時間の無駄だなーいいのかなー？	What a waste of time… Is that really okay?
-AYA:11:309	text	scene	そっ　そこドコよ！	Wh-where are you?!
-AYA:11:322	text	scene	えーと？大渇湖（だいかつこ）の南端かしら…。	Let's see… The south end of Lake Daikatsu, I think.
-AYA:11:326	text	scene	ふーん。おもしろい！	Hmph. Interesting!
-AYA:11:331	text	scene	私いま、日保市（ひぼし）にいるの！	I'm in Hiboshi City right now!
-AYA:11:344	text	scene	えっ！会社じゃないの！？	What?! You're not at the office?!
-AYA:11:348	text	scene	３００往復されない内に追いつけると思うけどー！	I bet I'll catch you before you do 300 round trips!
-AYA:11:351	text	scene	追いついたらそこで交代ね！じゃ！	When I catch up, we switch! Bye!
-AYA:11:360	text	scene	あっ！夏実…！	Ah! Natsumi…!
+AYA:11:93	text	stage	はいはーいっ。こちら絢音ちゃん！	Hello-o! Ayane speaking!
+AYA:11:100	text	stage	はいはいぢゃないわよッ！	Don't you "hello-o" me!
+AYA:11:103	text	stage	どこ行ってんのアンタはッ！！	Where on earth did you wander off to?!
+AYA:11:107	text	stage	何だ夏実かぁ…何か用？	Oh, it's just Natsumi… What do you want?
+AYA:11:111	text	stage	何か用じゃないっ！	Don't you "what do you want" me!
+AYA:11:116	text	stage	はぁーい、絢音です！	Hiii, Ayane here!
+AYA:11:123	text	stage	絢音！私よッ！今どこ！？	Ayane! It's me! Where are you?!
+AYA:11:127	text	stage	何だ夏実か…何よ、やぶから棒にぃ！	Oh, it's Natsumi… What, out of nowhere?
+AYA:11:131	text	stage	何って…！	What do you mean, "what"…!
+AYA:11:136	text	stage	あーい、だれー？	Yeah, who is it?
+AYA:11:143	text	stage	私よ！私！	It's me! Me, me!
+AYA:11:146	text	stage	アンタいまドコにいんの！？	Where are you right now?!
+AYA:11:156	text	stage	え？　和多　志さん？	Huh? Your name is "Mimi"?
+AYA:11:160	text	stage	んー　変わった御名前ですねぇ…。	Hmm, what an unusual name…
+AYA:11:170	text	stage	…ケンカ売ってんのアンタ！	…Are you looking for a fight?!
+AYA:11:180	text	stage	やーねー！冗談もわかんないのかしら…？	Ugh! Can't you even take a joke…?
+AYA:11:190	text	stage	ふー…。分かりたくも無いわよ！	Phew… I don't WANT to take your jokes!
+AYA:11:194	text	stage	あっ！そんな事より…。	Ah! More importantly…
+AYA:11:205	text	stage	驚いたわよ！華鈴社長からいきなり連絡もらって！	You scared me! Boss Karin suddenly called me!
+AYA:11:209	text	stage	連絡ぅ？	Called you?
+AYA:11:213	text	stage	え？誰かに待ち伏せされたって…。	She said someone ambushed you…
+AYA:11:223	text	stage	…ああ、あれ！	…Oh, that!
+AYA:11:226	text	stage	別に大した事じゃないわよ！	It was no big deal!
+AYA:11:229	text	stage	山賊とか追剥ぎとかがほんの２・３百人出ただけ…。	Just two or three hundred bandits and highwaymen…
+AYA:11:233	text	stage	ま・私にかかれば赤子も同ぉ然だったけどね！	Child's play for someone like me, of course!
+AYA:11:236	text	stage	ほーほほほほほっ！！	Ohohohohoho!!
+AYA:11:240	text	stage	はいはい…冗談はもういいから！	Yeah, yeah… Enough with the jokes!
+AYA:11:249	text	stage	とにかく！	Anyway!
+AYA:11:258	text	stage	少しでも危険があるのならそこで待ってなさい！	If there's any danger at all, wait right there!
+AYA:11:261	text	stage	私が代わりに配達するわッ！	I'll make the delivery instead!
+AYA:11:271	text	stage	何よそれ。	What's that supposed to mean?
+AYA:11:274	text	stage	心配ないって言ってるでしょっ！	I told you there's nothing to worry about!
+AYA:11:278	text	stage	信用出来ない！	I don't trust you!
+AYA:11:288	text	stage	…。	…
+AYA:11:291	text	stage	ふーん。でもなぁー。	Hmm. Well, I dunno…
+AYA:11:295	text	stage	なによ！	What?!
+AYA:11:299	text	stage	私の足なら、夏実が来るまでに	With my legs, by the time you get here,
+AYA:11:302	text	stage	こっから３００往復は出来ちゃうのになー。	I could run there and back 300 times.
+AYA:11:305	text	stage	時間の無駄だなーいいのかなー？	What a waste of time… Is that really okay?
+AYA:11:309	text	stage	そっ　そこドコよ！	Wh-where are you?!
+AYA:11:322	text	stage	えーと？大渇湖（だいかつこ）の南端かしら…。	Let's see… The south end of Lake Daikatsu, I think.
+AYA:11:326	text	stage	ふーん。おもしろい！	Hmph. Interesting!
+AYA:11:331	text	stage	私いま、日保市（ひぼし）にいるの！	I'm in Hiboshi City right now!
+AYA:11:344	text	stage	えっ！会社じゃないの！？	What?! You're not at the office?!
+AYA:11:348	text	stage	３００往復されない内に追いつけると思うけどー！	I bet I'll catch you before you do 300 round trips!
+AYA:11:351	text	stage	追いついたらそこで交代ね！じゃ！	When I catch up, we switch! Bye!
+AYA:11:360	text	stage	あっ！夏実…！	Ah! Natsumi…!
 AYA:11:376	text	stage	…ずっるーいっ！	…No fair!
 AYA:11:379	text	stage	ちっくしょー！見てろ！	Dammit! Just you watch!
 AYA:12:0	name	scene	絢音	Ayane
@@ -949,21 +949,21 @@ AYA:35:1	name	scene	夏実	Natsumi
 AYA:35:2	name	scene	ドルチェ	Dolce
 AYA:35:3	name	scene	こんごう	Kongou
 AYA:35:12	text	stage	こっこんなばかなー！	Th-this can't be!
-AYA:35:41	text	scene	どお？	How's that?
-AYA:35:44	text	scene	まあ、私の手に掛かればざっとこんなもんよ！	Well, that's what happens when I get involved!
-AYA:35:52	text	scene	絢音…。	Ayane…
-AYA:35:59	text	scene	夏実なんか焦げてない？	Natsumi, are you a little charred?
-AYA:35:63	text	scene	そ・そんな事ないわよ！	N-no, I'm not!
-AYA:35:66	text	scene	気のせいよッ！	You're imagining it!
-AYA:35:70	text	scene	でも煙出てるわよ？	But you're smoking.
-AYA:35:74	text	scene	うるさいわねぇー！	Oh, shut up!
-AYA:35:92	text	scene	ボンバー返しなさい！	Give back my bomb!
-AYA:35:97	text	scene	もー、しつこいよ！	Geez, give it a rest!
-AYA:35:102	text	scene	大事な書類取られといてよくそんな事いえるわねェ？	You lost important papers and you dare say that?
-AYA:35:107	text	scene	うっ…！	Ugh…!
-AYA:35:115	text	scene	夏実さん、絢音さん？	Natsumi, Ayane?
-AYA:35:118	text	scene	この事件、まだ終わってないわよッ！	This case isn't over yet!
-AYA:35:122	text	scene	え？	Huh?
+AYA:35:41	text	stage	どお？	How's that?
+AYA:35:44	text	stage	まあ、私の手に掛かればざっとこんなもんよ！	Well, that's what happens when I get involved!
+AYA:35:52	text	stage	絢音…。	Ayane…
+AYA:35:59	text	stage	夏実なんか焦げてない？	Natsumi, are you a little charred?
+AYA:35:63	text	stage	そ・そんな事ないわよ！	N-no, I'm not!
+AYA:35:66	text	stage	気のせいよッ！	You're imagining it!
+AYA:35:70	text	stage	でも煙出てるわよ？	But you're smoking.
+AYA:35:74	text	stage	うるさいわねぇー！	Oh, shut up!
+AYA:35:92	text	stage	ボンバー返しなさい！	Give back my bomb!
+AYA:35:97	text	stage	もー、しつこいよ！	Geez, give it a rest!
+AYA:35:102	text	stage	大事な書類取られといてよくそんな事いえるわねェ？	You lost important papers and you dare say that?
+AYA:35:107	text	stage	うっ…！	Ugh…!
+AYA:35:115	text	stage	夏実さん、絢音さん？	Natsumi, Ayane?
+AYA:35:118	text	stage	この事件、まだ終わってないわよッ！	This case isn't over yet!
+AYA:35:122	text	stage	え？	Huh?
 AYA:37:0	name	scene	絢音	Ayane
 AYA:37:1	name	scene	夏実	Natsumi
 AYA:37:2	name	scene	ドルチェ	Dolce
@@ -1256,42 +1256,42 @@ HARU:4:67	text	stage	…。	…
 HARU:4:70	text	stage	あげな～い！	Nope~!
 HARU:5:0	name	scene	春菜	Haruna
 HARU:5:1	name	scene	夏実	Natsumi
-HARU:5:25	text	scene	はい・こちら夏実。	Hello, Natsumi speaking.
-HARU:5:42	text	scene	あっ夏実！？今ねぇ　山賊がでたよ！	Oh, Natsumi!? Guess what, bandits showed up!
-HARU:5:54	text	scene	えっ？山賊！？	What? Bandits!?
-HARU:5:58	text	scene	でも大丈夫！うまく切り抜けたから心配ないよ！	But it's OK! I got away, so don't worry!
-HARU:5:61	text	scene	これより最短ルートで鉄道に向かいまーす！	Heading for the railway by the shortest route!
-HARU:5:71	text	scene	そう、良かった…！気を付けてね？	Oh, good…! Be careful, OK?
-HARU:5:74	text	scene	何かあったらすぐに知らせるのよッ！？	Let me know right away if anything happens!
-HARU:5:78	text	scene	はーい！	Okay!
-HARU:5:84	text	scene	あっ夏実！？今ねぇ、山賊に待ち伏せされたんだよッ！？	Oh, Natsumi!? Guess what, bandits ambushed me!
-HARU:5:96	text	scene	えっ？山賊ですって！？	What? Bandits, you say!?
-HARU:5:100	text	scene	うん！すっごく顔恐かったぁ！	Yeah! Their faces were super scary!
-HARU:5:104	text	scene	…それで怪我は？荷物はどうなったの！？	…Are you hurt? What about the parcel!?
-HARU:5:108	text	scene	ううん、無事！怪我もしてないよ。	Nope, all safe! I'm not hurt.
-HARU:5:118	text	scene	そう…。よかった…。	I see… Thank goodness…
-HARU:5:121	text	scene	で、どうする？配達代わる？	So, what now? Want me to take over?
-HARU:5:125	text	scene	うーん。いい！最後まで配達したい…！	Hmm. No! I want to finish the delivery…!
-HARU:5:129	text	scene	そう分かったわ…じゃ気を付けて！	All right then… be careful!
-HARU:5:132	text	scene	無理はしないでね！？	Don't push yourself, OK!?
-HARU:5:136	text	scene	うん！	Yup!
-HARU:5:139	text	scene	じゃこれから鉄道に向かいまーす！	Heading for the railway now!
-HARU:5:145	text	scene	あ・夏実！？今ね！今ね！	Oh, Natsumi!? Guess what! Guess what!
-HARU:5:148	text	scene	春菜、山賊に襲われたんだよッ！	Haruna got attacked by bandits!
-HARU:5:160	text	scene	ええっ？襲われた！？	What!? Attacked!?
-HARU:5:170	text	scene	うん！それでね？それでねッ…！？	Yeah! And then, and then…!
-HARU:5:174	text	scene	それで、怪我はッ！？	And? Are you hurt!?
-HARU:5:177	text	scene	荷物はどうなったの！？	What about the parcel!?
-HARU:5:181	text	scene	ううん！それは大丈夫だよ！？	Nope! Everything's fine!
-HARU:5:191	text	scene	そう、よかった！	Oh, thank goodness!
-HARU:5:194	text	scene	…で、どうする？配達代わる？	…So, what now? Want me to take over?
-HARU:5:198	text	scene	…うーん。	…Hmm.
-HARU:5:201	text	scene	春菜、最後まで配達したいな…。	Haruna wants to finish the delivery…
-HARU:5:205	text	scene	そうね…。わかったわ…。じゃ気を付けて！	I see… All right… Be careful, then!
-HARU:5:208	text	scene	何かあったらすぐ連絡してね！	Call me right away if anything happens!
-HARU:5:211	text	scene	無理はしないで！	Don't push yourself!
-HARU:5:215	text	scene	うん！わかった…！	Okay! Got it…!
-HARU:5:218	text	scene	じゃ　これから鉄道に向かうね…。	I'm heading for the railway now…
+HARU:5:25	text	stage	はい・こちら夏実。	Hello, Natsumi speaking.
+HARU:5:42	text	stage	あっ夏実！？今ねぇ　山賊がでたよ！	Oh, Natsumi!? Guess what, bandits showed up!
+HARU:5:54	text	stage	えっ？山賊！？	What? Bandits!?
+HARU:5:58	text	stage	でも大丈夫！うまく切り抜けたから心配ないよ！	But it's OK! I got away, so don't worry!
+HARU:5:61	text	stage	これより最短ルートで鉄道に向かいまーす！	Heading for the railway by the shortest route!
+HARU:5:71	text	stage	そう、良かった…！気を付けてね？	Oh, good…! Be careful, OK?
+HARU:5:74	text	stage	何かあったらすぐに知らせるのよッ！？	Let me know right away if anything happens!
+HARU:5:78	text	stage	はーい！	Okay!
+HARU:5:84	text	stage	あっ夏実！？今ねぇ、山賊に待ち伏せされたんだよッ！？	Oh, Natsumi!? Guess what, bandits ambushed me!
+HARU:5:96	text	stage	えっ？山賊ですって！？	What? Bandits, you say!?
+HARU:5:100	text	stage	うん！すっごく顔恐かったぁ！	Yeah! Their faces were super scary!
+HARU:5:104	text	stage	…それで怪我は？荷物はどうなったの！？	…Are you hurt? What about the parcel!?
+HARU:5:108	text	stage	ううん、無事！怪我もしてないよ。	Nope, all safe! I'm not hurt.
+HARU:5:118	text	stage	そう…。よかった…。	I see… Thank goodness…
+HARU:5:121	text	stage	で、どうする？配達代わる？	So, what now? Want me to take over?
+HARU:5:125	text	stage	うーん。いい！最後まで配達したい…！	Hmm. No! I want to finish the delivery…!
+HARU:5:129	text	stage	そう分かったわ…じゃ気を付けて！	All right then… be careful!
+HARU:5:132	text	stage	無理はしないでね！？	Don't push yourself, OK!?
+HARU:5:136	text	stage	うん！	Yup!
+HARU:5:139	text	stage	じゃこれから鉄道に向かいまーす！	Heading for the railway now!
+HARU:5:145	text	stage	あ・夏実！？今ね！今ね！	Oh, Natsumi!? Guess what! Guess what!
+HARU:5:148	text	stage	春菜、山賊に襲われたんだよッ！	Haruna got attacked by bandits!
+HARU:5:160	text	stage	ええっ？襲われた！？	What!? Attacked!?
+HARU:5:170	text	stage	うん！それでね？それでねッ…！？	Yeah! And then, and then…!
+HARU:5:174	text	stage	それで、怪我はッ！？	And? Are you hurt!?
+HARU:5:177	text	stage	荷物はどうなったの！？	What about the parcel!?
+HARU:5:181	text	stage	ううん！それは大丈夫だよ！？	Nope! Everything's fine!
+HARU:5:191	text	stage	そう、よかった！	Oh, thank goodness!
+HARU:5:194	text	stage	…で、どうする？配達代わる？	…So, what now? Want me to take over?
+HARU:5:198	text	stage	…うーん。	…Hmm.
+HARU:5:201	text	stage	春菜、最後まで配達したいな…。	Haruna wants to finish the delivery…
+HARU:5:205	text	stage	そうね…。わかったわ…。じゃ気を付けて！	I see… All right… Be careful, then!
+HARU:5:208	text	stage	何かあったらすぐ連絡してね！	Call me right away if anything happens!
+HARU:5:211	text	stage	無理はしないで！	Don't push yourself!
+HARU:5:215	text	stage	うん！わかった…！	Okay! Got it…!
+HARU:5:218	text	stage	じゃ　これから鉄道に向かうね…。	I'm heading for the railway now…
 HARU:6:0	name	scene	春菜	Haruna
 HARU:6:1	name	scene	雇われ	Hired Sword
 HARU:6:16	text	stage	くっくっくっ！今度は逃さんぞ！	Heh heh heh! You won't escape this time!
@@ -1342,29 +1342,29 @@ HARU:11:19	text	stage	うーん！涼し～い！	Mmm! So nice and cool!
 HARU:11:26	text	stage	やったあ！外だぁー！	Yay! I'm outside!
 HARU:11:35	text	stage	何とか助かった～！！	I made it out somehow!!
 HARU:11:46	text	stage	ん？	Hm?
-HARU:11:71	text	scene	はいはーい、春菜でーす。	Hellooo, Haruna speaking!
-HARU:11:78	text	scene	あ・春菜！？大丈夫？	Oh, Haruna!? Are you okay?
-HARU:11:81	text	scene	なんか無線つながらなかったわよ！？	I couldn't get through on the radio!
-HARU:11:91	text	scene	うん大丈夫！ちょっと穴に落ちただけー。	Yup, I'm fine! I just fell into a hole.
-HARU:11:100	text	scene	これから目的の町にむかいまーす！	I'm heading for the town now!
-HARU:11:110	text	scene	そう分かったわ。気を付けてね。	Okay, got it. Be careful.
-HARU:11:114	text	scene	はーい！	Okaaay!
-HARU:11:119	text	scene	はい・春菜です。	Yes, Haruna speaking.
-HARU:11:126	text	scene	あ・春菜！？大丈夫？	Oh, Haruna!? Are you okay?
-HARU:11:129	text	scene	なんか無線つながらなかったわよ！？	I couldn't get through on the radio!
-HARU:11:133	text	scene	うん…大丈夫。ちょっと無線のつながりにくい所を通っただけ。	Yeah… I'm fine. I just went through a spot with bad reception.
-HARU:11:136	text	scene	これから目的の町にむかいますー。	I'm heading for the town now.
-HARU:11:146	text	scene	そう分かったわ。無茶しないでね。	Okay, got it. Don't push yourself.
-HARU:11:150	text	scene	うん！	Okay!
-HARU:11:155	text	scene	はい・春菜だよ。	Yeah, it's Haruna…
-HARU:11:162	text	scene	あ・春菜！？大丈夫？	Oh, Haruna!? Are you okay?
-HARU:11:165	text	scene	なんか無線つながらなかったわよ！？	I couldn't get through on the radio!
-HARU:11:169	text	scene	うん、何とか生きてるぅ…。	Yeah, I'm still alive, barely…
-HARU:11:173	text	scene	え？	Huh?
-HARU:11:183	text	scene	あッ　大丈夫だいじょうぶ！	Ah, I'm fine, totally fine!
-HARU:11:186	text	scene	これから目的地に向かいます！	I'm heading for the destination now!
-HARU:11:196	text	scene	本当に大丈夫？無茶しないでね！？	Are you really okay? Don't push yourself!
-HARU:11:200	text	scene	はーい。	Okaaay.
+HARU:11:71	text	stage	はいはーい、春菜でーす。	Hellooo, Haruna speaking!
+HARU:11:78	text	stage	あ・春菜！？大丈夫？	Oh, Haruna!? Are you okay?
+HARU:11:81	text	stage	なんか無線つながらなかったわよ！？	I couldn't get through on the radio!
+HARU:11:91	text	stage	うん大丈夫！ちょっと穴に落ちただけー。	Yup, I'm fine! I just fell into a hole.
+HARU:11:100	text	stage	これから目的の町にむかいまーす！	I'm heading for the town now!
+HARU:11:110	text	stage	そう分かったわ。気を付けてね。	Okay, got it. Be careful.
+HARU:11:114	text	stage	はーい！	Okaaay!
+HARU:11:119	text	stage	はい・春菜です。	Yes, Haruna speaking.
+HARU:11:126	text	stage	あ・春菜！？大丈夫？	Oh, Haruna!? Are you okay?
+HARU:11:129	text	stage	なんか無線つながらなかったわよ！？	I couldn't get through on the radio!
+HARU:11:133	text	stage	うん…大丈夫。ちょっと無線のつながりにくい所を通っただけ。	Yeah… I'm fine. I just hit a spot with bad reception.
+HARU:11:136	text	stage	これから目的の町にむかいますー。	I'm heading for the town now.
+HARU:11:146	text	stage	そう分かったわ。無茶しないでね。	Okay, got it. Don't push yourself.
+HARU:11:150	text	stage	うん！	Okay!
+HARU:11:155	text	stage	はい・春菜だよ。	Yeah, it's Haruna…
+HARU:11:162	text	stage	あ・春菜！？大丈夫？	Oh, Haruna!? Are you okay?
+HARU:11:165	text	stage	なんか無線つながらなかったわよ！？	I couldn't get through on the radio!
+HARU:11:169	text	stage	うん、何とか生きてるぅ…。	Yeah, I'm still alive, barely…
+HARU:11:173	text	stage	え？	Huh?
+HARU:11:183	text	stage	あッ　大丈夫だいじょうぶ！	Ah, I'm fine, totally fine!
+HARU:11:186	text	stage	これから目的地に向かいます！	I'm heading for the destination now!
+HARU:11:196	text	stage	本当に大丈夫？無茶しないでね！？	Are you really okay? Don't push yourself!
+HARU:11:200	text	stage	はーい。	Okaaay.
 HARU:12:0	name	scene	春菜	Haruna
 HARU:12:1	name	scene	雇われ	Hired Sword
 HARU:12:11	text	stage	ふふっ　お遊びは終わりだ！	Heh heh. Playtime's over!
@@ -1613,9 +1613,9 @@ HARU:35:0	name	scene	春菜	Haruna
 HARU:35:1	name	scene	ドルチェ	Dolce
 HARU:35:2	name	scene	こんごう	Kongou
 HARU:35:11	text	stage	こっこんなばかなー！	Th-this can't be!
-HARU:35:26	text	scene	夏実さん、春菜さん？	Natsumi, Haruna?
-HARU:35:29	text	scene	この事件、まだ終わってないわよッ！	This case isn't closed yet!
-HARU:35:33	text	scene	え？	Huh?
+HARU:35:26	text	stage	夏実さん、春菜さん？	Natsumi, Haruna?
+HARU:35:29	text	stage	この事件、まだ終わってないわよッ！	This case isn't closed yet!
+HARU:35:33	text	stage	え？	Huh?
 HARU:36:0	name	scene	春菜	Haruna
 HARU:36:1	name	scene	夏実	Natsumi
 HARU:36:2	name	scene	ドルチェ	Dolce
@@ -1957,14 +1957,14 @@ KARI:11:89	text	stage	アンタって猫は…！	You and your cat brain…!
 KARI:11:93	text	stage	昔っからそーいうー猫よねッ！	You've ALWAYS been that kind of cat!
 KARI:11:98	text	stage	うん。	Yup.
 KARI:11:108	text	stage	あら？	Oh?
-KARI:11:124	text	scene	はい・華鈴よ。	Hello, Karin speaking.
-KARI:11:131	text	scene	華鈴社長！待ち伏せを受けました！	Boss Karin! We were ambushed!
-KARI:11:143	text	scene	えっ？何ですって！	What? What did you say?!
-KARI:11:147	text	scene	何とか切り抜けましたが状況が判りません。	We got through, but I don't know what's going on.
-KARI:11:150	text	scene	山道で追っ手を振り切って鉄道に向かいます。	I'll lose them on the mountain road and head for the railway.
-KARI:11:160	text	scene	わっわかったわッ！じゃっ　気を付けて。	R-right! Okay, be careful!
-KARI:11:163	text	scene	何か判ったら知らせるわッ。	I'll call you if I find out anything!
-KARI:11:167	text	scene	はいッ！！	Yes, ma'am!!
+KARI:11:124	text	stage	はい・華鈴よ。	Hello, Karin speaking.
+KARI:11:131	text	stage	華鈴社長！待ち伏せを受けました！	Boss Karin! We were ambushed!
+KARI:11:143	text	stage	えっ？何ですって！	What? What did you say?!
+KARI:11:147	text	stage	何とか切り抜けましたが状況が判りません。	We got through, but I don't know what's going on.
+KARI:11:150	text	stage	山道で追っ手を振り切って鉄道に向かいます。	I'll lose them on the mountain road and head for the railway.
+KARI:11:160	text	stage	わっわかったわッ！じゃっ　気を付けて。	R-right! Okay, be careful!
+KARI:11:163	text	stage	何か判ったら知らせるわッ。	I'll call you if I find out anything!
+KARI:11:167	text	stage	はいッ！！	Yes, ma'am!!
 KARI:11:186	text	stage	ごめんねクーリー。	Sorry, Cooley.
 KARI:11:189	text	stage	ちょっと脱線するわよ？	We're going off the rails a bit, okay?
 KARI:11:194	text	stage	うーん、鉄道だけに脱線とは…。	Hmm, off the rails, on a railway…
@@ -2208,16 +2208,16 @@ KARI:35:0	name	scene	夏実	Natsumi
 KARI:35:1	name	scene	ドルチェ	Dolce
 KARI:35:2	name	scene	こんごう	Kongou
 KARI:35:11	text	stage	こっこんなばかなー！	Th-this can't be happening!
-KARI:35:27	text	scene	はい。夏実さん。	Here you go, Natsumi.
-KARI:35:35	text	scene	あ…有難うごさいます！	Th-thank you very much!
-KARI:35:39	text	scene	！？どうして私の名前を？	!? How do you know my name?
-KARI:35:49	text	scene	え？あっ！そっそれは…	Huh? Oh! W-well, that's…
-KARI:35:52	text	scene	ある人に、あなたの事を頼まれたの…。	Someone asked me to look out for you…
-KARI:35:56	text	scene	あるひと？	Someone?
-KARI:35:60	text	scene	いやその…。	Er, well…
-KARI:35:68	text	scene	そんな事より夏実さん？	More importantly, Natsumi?
-KARI:35:71	text	scene	この事件、まだ終わってないわよッ！	This case isn't over yet!
-KARI:35:75	text	scene	え？	Huh?
+KARI:35:27	text	stage	はい。夏実さん。	Here you go, Natsumi.
+KARI:35:35	text	stage	あ…有難うごさいます！	Th-thank you very much!
+KARI:35:39	text	stage	！？どうして私の名前を？	!? How do you know my name?
+KARI:35:49	text	stage	え？あっ！そっそれは…	Huh? Oh! W-well, that's…
+KARI:35:52	text	stage	ある人に、あなたの事を頼まれたの…。	Someone asked me to look out for you…
+KARI:35:56	text	stage	あるひと？	Someone?
+KARI:35:60	text	stage	いやその…。	Er, well…
+KARI:35:68	text	stage	そんな事より夏実さん？	More importantly, Natsumi?
+KARI:35:71	text	stage	この事件、まだ終わってないわよッ！	This case isn't over yet!
+KARI:35:75	text	stage	え？	Huh?
 KARI:36:0	name	scene	ドルチェ	Dolce
 KARI:36:1	name	scene	クーリー	Cooley
 KARI:36:11	text	stage	さ・この列車に乗って行けば夏実と駅で会えるはずよ！	Take this train and we'll meet Natsumi at the station!
