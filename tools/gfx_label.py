@@ -2,6 +2,8 @@
 gfx/<path>/<entry>.png, starting from the original TIM each time (so rerunning is idempotent).
 Each rect is cleared to index 0, then the text is drawn centred without anti-aliasing: stroke index FILL, a drop
 shadow index SHADOW one pixel right and down (the original lettering's style). size = font px height ('' = 12).
+style split=X,Y: the sheet stores the label as two half-height strips (best-score screen): rows 0..h/2 go to x,y,
+rows h/2..h to X,Y.
   .venv/bin/python tools/gfx_label.py            (writes the PNGs, prints any label that had to be squeezed)"""
 import csv, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -53,6 +55,11 @@ def main():
             for yy in range(h):
                 c = collections.Counter(px[x + xx, y + yy] for xx in range(w) if px[x + xx, y + yy])
                 grad.append(c.most_common(1)[0][0] if c else FILL)
+        split = (r.get('style') or '').startswith('split=')
+        if split:   # draw on a blank canvas, then copy the two halves into the sheet
+            sheet, (bx, by) = im, map(int, r['style'][6:].split(','))
+            im, x, y = Image.new('P', (w, h)), 0, 0
+            px = im.load()
         keep = r.get('style') == 'keepbg'   # clear to the background of the gap row just above the rect
         for yy in range(h):
             for xx in range(w):
@@ -64,6 +71,10 @@ def main():
                     for dx, dy in ((1, 0), (0, 1), (1, 1)):
                         if shadow >= 0 and xx + dx < w and yy + dy < h and not mp[xx + dx, yy + dy]:
                             px[x + xx + dx, y + yy + dy] = shadow
+        if split:
+            sheet.paste(im.crop((0, 0, w, h // 2)), (int(r['x']), int(r['y'])))
+            sheet.paste(im.crop((0, h // 2, w, h)), (bx, by))
+            im = sheet
     for (path, e), im in imgs.items():
         out = os.path.join(gfx.SRC, path, f'{e:02d}.png')
         os.makedirs(os.path.dirname(out), exist_ok=True)

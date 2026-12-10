@@ -41,8 +41,8 @@ ETC/NAME.TA	6	0	144	48	16	12	Normal	0
 ETC/NAME.TA	6	0	160	64	16	12	Easy	0
 ETC/NAME.TA	6	80	224	64	16	12	Rumble	0
 ETC/NAME.TA	6	0	224	80	16	12	Congrats!	0
-ETC/TITLE.TA	1	112	144	144	32	24	Best Score	1
-ETC/NAME.TA	6	112	144	144	32	24	Best Score	1
+ETC/TITLE.TA	1	112	144	144	24	24	Best Score	1
+ETC/NAME.TA	6	112	144	144	24	24	Best Score	1
 ETC/ONLYONE.TA	1	0	0	128	16	12	Continue		
 ETC/ONLYONE.TA	1	0	16	112	16	12	Back to Title		
 ETC/ONLYONE.TA	1	112	32	144	16	12	Really quit?		
@@ -60,3 +60,10 @@ ETC/CLEAR.TIM	0	32	49	74	11	11	Max Hits	0	l	keepbg	7	-1
 ETC/CLEAR.TIM	0	32	65	74	11	11	Max Air Time	0	l	keepbg	7	-1
 ETC/CLEAR.TIM	0	32	81	32	11	11	Total	0	l	keepbg	7	-1
 ETC/CLEAR.TIM	0	32	97	74	11	11	Score	0	l	keepbg	7	-1
+# best-score screen (sprites read from the GPU packets): rank suffix ばん, and two labels stored as top/bottom strips
+ETC/TITLE.TA	1	224	128	32	16	12	.	1	l
+ETC/TITLE.TA	1	80	168	80	16	12	Max Hits	0	l	split=160,168
+ETC/TITLE.TA	1	0	24	96	16	12	Air Time	0	l	split=96,24
+ETC/NAME.TA	6	224	128	32	16	12	.	1	l
+ETC/NAME.TA	6	80	168	80	16	12	Max Hits	0	l	split=160,168
+ETC/NAME.TA	6	0	24	96	16	12	Air Time	0	l	split=96,24

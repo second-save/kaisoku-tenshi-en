@@ -41,6 +41,13 @@
   OPENING.STR is the song (not subtitled). On-screen Japanese in OP0 (signs, newspaper, graph labels) not covered.
   Released as v1.1 (build 28502c2b641453fa6f0890698f238fc45ee951a7, patch SHA-1 08bf38ae6d2d2543681f8c46739ff3eda2eb2af2).
 
+## Best-score screen (2026-12-10, after v1.1)
+- Options > View Scores (tools/routes/scores.txt). Sprites read from the GPU packets in a RAM dump
+  (tools/lua/vramdump.lua): TITLE.TA #1 ばん 32x16 @224,128 -> "."; 最大HIT and 最大滞空 are 64x16 labels stored as
+  two 8-row strips (top @80,168 / bottom @160,168; top @0,24 / bottom @96,24) -> "Max Hits" / "Air Time"
+  (gfx_label.py style split=X,Y). The "Best Score" box was 32 px tall and erased the HIT strips: now 24 like the
+  original. Seen in game. Not in a release yet.
+
 ## Published (2026-12-10)
 - https://github.com/second-save/kaisoku-tenshi-en, release v1.0 (build 338508878f00f895eaa97408857898f3fdbaaf94,
   patch SHA-1 8d023ff40dffdc63b522667912fee43dacff7716). QA gate passed (141 sheets).
