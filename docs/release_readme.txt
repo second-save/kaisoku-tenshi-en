@@ -27,7 +27,8 @@ What's translated
 -----------------
 - All story scenes and in-stage dialogue for every route (Natsumi, Ayane, Haruna, Karin, the Hired Sword),
   choices included: about 2,500 lines.
-- Menus drawn as pictures: title menu, options, pause menu, character select names, stage results, TIME UP.
+- Menus drawn as pictures: title menu, options, best-score table, pause menu, character select names, stage results,
+  TIME UP.
 - Signs, captions and props in the story scenes and endings, and the readable signs in the stages.
 - Memory card messages, item messages and the staff credits (Western name order).
 - Subtitles for the voiced intro video (Natsumi's business log after the opening song).

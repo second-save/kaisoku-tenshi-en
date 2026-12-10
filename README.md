@@ -19,7 +19,7 @@ your own copy of the Japanese disc.
 | Part | Status |
 |---|---|
 | Story scenes and in-stage dialogue, every route (Natsumi, Ayane, Haruna, Karin, the Hired Sword), choices | English (about 2,500 lines) |
-| Menus drawn as pictures (title, options, pause, character select, stage results, TIME UP) | English |
+| Menus drawn as pictures (title, options, best-score table, pause, character select, stage results, TIME UP) | English |
 | Signs, captions and props in story scenes and endings, readable signs in the stages | English |
 | Memory card and item messages | English |
 | Staff credits | English, Western name order |

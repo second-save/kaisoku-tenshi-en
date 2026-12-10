@@ -46,7 +46,8 @@
   (tools/lua/vramdump.lua): TITLE.TA #1 ばん 32x16 @224,128 -> "."; 最大HIT and 最大滞空 are 64x16 labels stored as
   two 8-row strips (top @80,168 / bottom @160,168; top @0,24 / bottom @96,24) -> "Max Hits" / "Air Time"
   (gfx_label.py style split=X,Y). The "Best Score" box was 32 px tall and erased the HIT strips: now 24 like the
-  original. Seen in game. Not in a release yet.
+  original. Seen in game. Released as v1.2 (build f1a1f2a879f34a43fb56e2aec6ddb5d99046a188, patch SHA-1
+  e992b3050230742deb925329f7a32017a9408d17).
 
 ## Published (2026-12-10)
 - https://github.com/second-save/kaisoku-tenshi-en, release v1.0 (build 338508878f00f895eaa97408857898f3fdbaaf94,

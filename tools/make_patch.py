@@ -5,7 +5,7 @@ usage: python3 tools/make_patch.py [--force]  ->  build/release/Kaisoku_Tenshi_E
 Run tools/build.py first. Nothing here is published."""
 import hashlib, os, subprocess, sys, zipfile, zlib
 
-VERSION = '1.1'
+VERSION = '1.2'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(ROOT, 'rom', 'Kaisoku Tenshi - The Rapid Angel (Japan) (Track 1).bin')
 NEW = os.path.join(ROOT, 'build', 'Kaisoku Tenshi - The Rapid Angel (English) (Track 1).bin')
