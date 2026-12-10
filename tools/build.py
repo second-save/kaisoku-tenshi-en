@@ -173,9 +173,11 @@ def main():
     staff = {r['jp']: r['en'] for r in csv.DictReader(open(f'{R}/text/staff.tsv', encoding='utf-8'), delimiter='\t',
                                                          quoting=csv.QUOTE_NONE) if r['en']}
     ops = scr.parse(disc.read_file('VIS/ED/STAFF.SCR'))
-    for op in ops:   # credits: full-width English (KANJI.OL's ASCII hook isn't resident during the staff roll)
+    for op in ops:   # credits: ASCII pairs, drawn by the stage hook (BIOS 16-px path; the ARC stays loaded). Full-width
+        # English overflowed the staff roll's per-frame budget (broken background, hang).
         if op.code == 0x29 and op.text.decode('cp932') in staff:
-            op.text = exetext.fullwidth(staff[op.text.decode('cp932')])
+            t = staff[op.text.decode('cp932')]
+            op.text = (t + ' ' * (len(t) % 2)).encode('ascii')
     put('VIS/ED/STAFF.SCR', scr.build(ops), move=True)   # loads into the old 34 KB script buffer
     exetext.patch(exe, mark)
     w.write('SLPS_015.53', bytes(exe))

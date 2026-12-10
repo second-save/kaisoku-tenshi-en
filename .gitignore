@@ -16,3 +16,4 @@ tools/armips
 /tools/redux
 .venv
 /Kaisoku Tenshi - The Rapid Angel (Japan)/
+!tools/debug/
