@@ -179,6 +179,12 @@ def main():
             t = staff[op.text.decode('cp932')]
             op.text = (t + ' ' * (len(t) % 2)).encode('ascii')
     put('VIS/ED/STAFF.SCR', scr.build(ops), move=True)   # loads into the old 34 KB script buffer
+    # The roll copies every credit into a 0x800-byte buffer at 0x801D7A18 ("STRING BUFFER OVER" at the limit). JP fills
+    # 0x7B2, English 0x828. Limit -> 0x900: the next 0x100 bytes are untouched during the roll (tools/lua/gapwatch.lua).
+    ol = bytearray(disc.read_file('VIS/ED/STAFF.OL'))
+    assert ol[0x418:0x41C] == bytes.fromhex('0008632c')   # sltiu v1, v1, 0x800
+    ol[0x419] = 0x09
+    put('VIS/ED/STAFF.OL', bytes(ol))
     exetext.patch(exe, mark)
     w.write('SLPS_015.53', bytes(exe))
     w.f.close()

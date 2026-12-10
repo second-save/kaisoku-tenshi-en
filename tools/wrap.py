@@ -12,7 +12,7 @@ def lines(s, width=None):
     width = width or 2 * LINE_CELLS
     out = []
     for para in s.split('\\n'):
-        cur = ''
+        cur, start = '', len(out)
         for word in para.split(' '):
             if not cur:
                 cur = word
@@ -20,6 +20,10 @@ def lines(s, width=None):
                 cur += ' ' + word
             else:
                 out.append(cur); cur = word
+        if len(out) > start and ' ' not in cur and ' ' in out[-1] \
+                and len(cur) + 1 + len(out[-1].rsplit(' ', 1)[1]) <= width:
+            head, last = out[-1].rsplit(' ', 1)   # no one-word last line: bring the previous word down with it
+            out[-1], cur = head, last + ' ' + cur
         out.append(cur)
     return out
 
@@ -60,6 +64,7 @@ if __name__ == '__main__':
     assert encode('ab\\ncd') == b'ab\r\ncd'
     assert encode('a' * 41 + ' b') == b'a' * 41 + b' b '
     assert encode('a' * 40 + ' bb') == b'a' * 40 + b'\r\nbb'
+    assert lines('aaa bbb ccc', 8) == ['aaa', 'bbb ccc'] and lines('aa\\nbb cc', 5) == ['aa', 'bb cc']
     assert encode('a' * 30 + ' bb', box='stage') == b'a' * 30 + b'\r\nbb'
     assert check('a ' * 40, 'stage') and not check('a ' * 30, 'stage')
     print('ok')
