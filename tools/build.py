@@ -97,7 +97,7 @@ def newline_continued(ops):
     import rows
     col = 0
     for op in ops:
-        if op.code in (0x0E, 0x14, 0x2A) or (op.code == 0x13 and op.args[0]):   # 2A: picture change clears the window
+        if op.code in (0x0E, 0x14, 0x07) or (op.code == 0x13 and op.args[0]):   # 07: a name label starts a fresh window (2A, a picture change, does not)
             col = 0
         elif op.code == 0x15:
             col = 0
